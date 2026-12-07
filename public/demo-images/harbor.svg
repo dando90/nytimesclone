@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 600">
+  <title>Ferry crossing a sheltered harbor</title>
+  <rect width="960" height="600" fill="#eadac2"/>
+  <circle cx="734" cy="142" r="63" fill="#d78a51"/>
+  <path d="M0 327 228 177 406 327 598 219 960 317V430H0Z" fill="#89988d"/>
+  <path d="M0 361 242 248 334 340 541 287 758 353 960 271V447H0Z" fill="#4a6764"/>
+  <path d="M0 376Q430 353 960 386V600H0Z" fill="#3c6874"/>
+  <path d="M0 452h190m-94 22h159m233-61h263m-118 50h234m-483 82h300m-625-18h181" stroke="#a9b5a3" stroke-width="4" opacity=".8"/>
+  <path d="M328 409h261l-53 54H362z" fill="#b15b40"/>
+  <path d="M359 405v-45h157l44 45z" fill="#f3e7d0"/>
+  <path d="M372 372h30v19h-30zm43 0h30v19h-30zm43 0h30v19h-30z" fill="#314c52"/>
+  <path d="M406 360v-39h32v39" fill="#273f43"/>
+  <path d="M282 484q179 21 321-9m-252 30q191 15 287-25" fill="none" stroke="#ece0c7" stroke-width="5"/>
+</svg>

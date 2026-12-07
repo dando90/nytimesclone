@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 600">
+  <title>Seedlings growing under greenhouse glass</title>
+  <rect width="960" height="600" fill="#dce0c7"/>
+  <path d="M0 348h960v252H0z" fill="#ac9266"/>
+  <path d="M53 350 49 222 215 54h520l173 169v127M49 222h859M474 54v296M215 54l-42 296M735 54l49 296M65 350h831" fill="none" stroke="#677766" stroke-width="8"/>
+  <path d="M88 382h324L271 600H0zm459 0h321l92 218H694z" fill="#685a47"/>
+  <path d="M96 385h303m-326 51h287m-323 65h283m237-116h300m-270 52h295m-255 64h298" stroke="#b09a72" stroke-width="6"/>
+  <g fill="#4e704e">
+    <path d="M161 440q-29-79-81-81 17 51 81 81 10-69 69-85-7 58-69 85zm112 76q-26-83-81-94 5 61 81 94 12-82 85-91-12 69-85 91zm431-75q-23-74-79-90 9 63 79 90 8-77 75-83-15 58-75 83zm108 77q-28-81-87-98 6 63 87 98 18-79 84-83-13 57-84 83z"/>
+  </g>
+  <path d="M160 441V393m113 127v-56m431-22v-46m108 125v-53" stroke="#c1c58c" stroke-width="3"/>
+</svg>

@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 600">
+  <title>Hand tools on a timber workbench</title>
+  <rect width="960" height="600" fill="#c5b49b"/>
+  <path d="M119 77h724v308H119z" fill="#677572"/>
+  <path d="M138 103h684m-684 53h684m-684 53h684m-684 53h684m-684 53h684m-684 53h684" fill="none" stroke="#a9b2a1" stroke-width="5" stroke-dasharray="4 32"/>
+  <path d="M220 141h32v137h-32zM516 120h25v146h-25zm172 14h30v138h-30z" fill="#b37c48"/>
+  <path d="M182 127h110v37H182zM485 127q0-30 43-30t43 30l-29 36h-28zm181-34h75v79h-75z" fill="#404746"/>
+  <path d="M329 133h93v127h-93z" fill="#9d5944"/>
+  <path d="M365 154h24v77h-24z" fill="#dbc699"/>
+  <path d="M57 396h846v29H57zm51 29h32v164h-32zm712 0h32v164h-32z" fill="#654c3d"/>
+  <path d="M183 364h199v32H183zM568 369h186v27H568z" fill="#9f6749"/>
+  <path d="M444 384c-33-10-28-46 6-48 24-1 35 26 15 37-19 9-39-5-26-16 9-6 19 1 16 6m5 21c51 12 60-8 39-21" fill="none" stroke="#e7cb8d" stroke-width="8" stroke-linecap="round"/>
+</svg>

@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 600">
+  <title>Bookshelves in a sunlit reading room</title>
+  <rect width="960" height="600" fill="#e1cfad"/>
+  <path d="M0 469h960v131H0z" fill="#af895f"/>
+  <path d="M71 79h410v380H71z" fill="#403f3c"/>
+  <path d="M94 103h364v159H94zm0 184h364v149H94z" fill="#735f49"/>
+  <path d="M122 146h34v116h-34zm101 21h41v95h-41zm110-34h32v129h-32zm51 184h29v119h-29zm-201 14h45v105h-45z" fill="#9d543f"/>
+  <path d="M162 130h27v132h-27zm126 39h35v93h-35zm-155 147h39v120h-39zm164 12h34v108h-34z" fill="#76877b"/>
+  <path d="M194 150h23v112h-23zm192 7h43v105h-43zm-147 185h50v94h-50zm101-43h29v137h-29z" fill="#c3925a"/>
+  <path d="M582 87h280v292H582z" fill="#665541"/>
+  <path d="M594 99h256v268H594z" fill="#b6c4b4"/>
+  <path d="M594 303 850 190v177H594z" fill="#d6d3ac"/>
+  <path d="M722 99v268M594 236h256" stroke="#665541" stroke-width="9"/>
+  <path d="m603 380 256 1 101 153H701z" fill="#f1d8a1" opacity=".67"/>
+  <path d="M521 473h326v22H521zm27 20h15v83h-15zm256 0h15v83h-15z" fill="#544537"/>
+  <path d="M631 443h63v30h-63z" fill="#8f5849"/>
+  <path d="m684 457 56-26 48 18-51 17z" fill="#fbefce" stroke="#715e4c" stroke-width="3"/>
+</svg>

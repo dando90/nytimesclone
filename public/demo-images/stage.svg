@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 600">
+  <title>A small theater stage before the audience arrives</title>
+  <rect width="960" height="600" fill="#2f4142"/>
+  <path d="M173 0h614l-71 487H244z" fill="#5b6d65"/>
+  <path d="M0 0h215q43 177-42 429H0zm960 0H745q-43 177 42 429h173z" fill="#8a493e"/>
+  <path d="M46 0v429m57-429q32 230-18 429m78-429q49 174-37 429M914 0v429m-57-429q-32 230 18 429m-78-429q-49 174 37 429" fill="none" stroke="#b4634d" stroke-width="8"/>
+  <path d="M0 429h960v171H0z" fill="#a37756"/>
+  <ellipse cx="474" cy="500" rx="241" ry="55" fill="#d7a975"/>
+  <path d="M474 92 254 512h454L500 92z" fill="#ecd49c" opacity=".27"/>
+  <path d="M381 405h94v20h-94zm12 20h11v80h-11zm59 0h11v80h-11zm97-38h94v22h-94zm11 22h11v86h-11zm59 0h11v86h-11z" fill="#484541"/>
+  <path d="M485 84h17v24h-17z" fill="#e8c680"/>
+</svg>
