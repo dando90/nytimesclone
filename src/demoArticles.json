@@ -1,0 +1,4504 @@
+{
+  "sections": {
+    "home": {
+      "results": [
+        {
+          "item_type": "Article",
+          "uri": "demo:story:home",
+          "title": "A Seed Library Opens at the Old Ferry Terminal",
+          "byline": "By Demo Staff",
+          "created_date": "2025-03-01T10:00:00Z",
+          "url": "#",
+          "abstract": "Volunteers turned a retired ticket booth into a place to swap seeds.",
+          "multimedia": [
+            {
+              "url": "/projects/nytimesclone/demo-images/greenhouse.svg",
+              "caption": "Rows of seedlings grow under the glass of a community greenhouse.",
+              "copyright": "Demo illustration"
+            },
+            {
+              "url": "/projects/nytimesclone/demo-images/greenhouse.svg",
+              "caption": "Rows of seedlings grow under the glass of a community greenhouse.",
+              "copyright": "Demo illustration"
+            }
+          ]
+        },
+        {
+          "item_type": "Article",
+          "uri": "demo:story:greenhouse-3",
+          "title": "A Garden Bench Designed for a Longer Rest",
+          "byline": "By Demo Staff",
+          "created_date": "2025-03-13T09:00:00Z",
+          "url": "#",
+          "abstract": "Older volunteers tested sample seats at three heights and asked for backrests near the busiest paths.",
+          "multimedia": []
+        },
+        {
+          "item_type": "Article",
+          "uri": "demo:story:greenhouse-4",
+          "title": "An Orchard Saves Room for Late Bloomers",
+          "byline": "By Demo Staff",
+          "created_date": "2025-03-14T09:00:00Z",
+          "url": "#",
+          "abstract": "Growers set aside a narrow row to compare trees that flower after the last frost.",
+          "multimedia": []
+        },
+        {
+          "item_type": "Article",
+          "uri": "demo:story:greenhouse-5",
+          "title": "After the Last Tomato, a Shared Supper",
+          "byline": "By Demo Staff",
+          "created_date": "2025-03-15T09:00:00Z",
+          "url": "#",
+          "abstract": "Cooks made a neighborhood meal from the last ripe vegetables and saved the seeds for next year.",
+          "multimedia": []
+        },
+        {
+          "item_type": "Article",
+          "uri": "demo:story:harbor-0",
+          "title": "A New Crossing for the Early Ferry",
+          "byline": "By Demo Staff",
+          "created_date": "2025-03-10T09:00:00Z",
+          "url": "#",
+          "abstract": "A dawn sailing gives market vendors enough time to set up before the first customers arrive.",
+          "multimedia": [
+            {
+              "url": "/projects/nytimesclone/demo-images/harbor.svg",
+              "caption": "A ferry crosses a sheltered bay in the late afternoon.",
+              "copyright": "Demo illustration"
+            },
+            {
+              "url": "/projects/nytimesclone/demo-images/harbor.svg",
+              "caption": "A ferry crosses a sheltered bay in the late afternoon.",
+              "copyright": "Demo illustration"
+            }
+          ]
+        },
+        {
+          "item_type": "Article",
+          "uri": "demo:story:harbor-5",
+          "title": "The Race That Starts at the Last Buoy",
+          "byline": "By Demo Staff",
+          "created_date": "2025-03-15T09:00:00Z",
+          "url": "#",
+          "abstract": "A sailing club shortened its course to keep young crews within sight of the harbor entrance.",
+          "multimedia": []
+        },
+        {
+          "item_type": "Article",
+          "uri": "demo:story:harbor-6",
+          "title": "The Breakwater’s Smallest Tenants",
+          "byline": "By Demo Staff",
+          "created_date": "2025-03-16T09:00:00Z",
+          "url": "#",
+          "abstract": "A field survey records which mussels and anemones appeared after new stones were set along the pier.",
+          "multimedia": []
+        },
+        {
+          "item_type": "Article",
+          "uri": "demo:story:greenhouse-7",
+          "title": "A School Kitchen Tries a Different Lunch Calendar",
+          "byline": "By Demo Staff",
+          "created_date": "2025-03-17T09:00:00Z",
+          "url": "#",
+          "abstract": "The staff matched its menu to the harvest schedule and trialed two new lentil recipes with students.",
+          "multimedia": []
+        }
+      ]
+    },
+    "arts": {
+      "results": [
+        {
+          "item_type": "Article",
+          "uri": "demo:story:arts",
+          "title": "A Mural That Follows the Tide",
+          "byline": "By Demo Staff",
+          "created_date": "2025-03-02T10:00:00Z",
+          "url": "#",
+          "abstract": "Painters used the harbor's old depth markers to map a mural on a flood wall.",
+          "multimedia": [
+            {
+              "url": "/projects/nytimesclone/demo-images/stage.svg",
+              "caption": "Two stools sit under a spotlight on the stage of a small theater.",
+              "copyright": "Demo illustration"
+            },
+            {
+              "url": "/projects/nytimesclone/demo-images/stage.svg",
+              "caption": "Two stools sit under a spotlight on the stage of a small theater.",
+              "copyright": "Demo illustration"
+            }
+          ]
+        },
+        {
+          "item_type": "Article",
+          "uri": "demo:story:stage-4",
+          "title": "Two Stools and a Spotlight",
+          "byline": "By Demo Staff",
+          "created_date": "2025-03-14T09:00:00Z",
+          "url": "#",
+          "abstract": "A company pared down its set for a tour of libraries and community halls.",
+          "multimedia": []
+        },
+        {
+          "item_type": "Article",
+          "uri": "demo:story:stage-5",
+          "title": "A Score Rehearsed With the Doors Open",
+          "byline": "By Demo Staff",
+          "created_date": "2025-03-15T09:00:00Z",
+          "url": "#",
+          "abstract": "Neighbors heard the first run-through as musicians adjusted to the echo of a former tram depot.",
+          "multimedia": []
+        },
+        {
+          "item_type": "Article",
+          "uri": "demo:story:stage-6",
+          "title": "A Saturday Class in Stage Lighting",
+          "byline": "By Demo Staff",
+          "created_date": "2025-03-16T09:00:00Z",
+          "url": "#",
+          "abstract": "Students worked in pairs to light the same scene using one lamp and two borrowed reflectors.",
+          "multimedia": []
+        },
+        {
+          "item_type": "Article",
+          "uri": "demo:story:workshop-1",
+          "title": "The Tool Shop Keeps Its Old Price Tags",
+          "byline": "By Demo Staff",
+          "created_date": "2025-03-11T09:00:00Z",
+          "url": "#",
+          "abstract": "An owner cataloged handwritten tags before taking down shelves built by the previous generation.",
+          "multimedia": [
+            {
+              "url": "/projects/nytimesclone/demo-images/workshop.svg",
+              "caption": "Hand tools hang above a timber bench in a shared workshop.",
+              "copyright": "Demo illustration"
+            },
+            {
+              "url": "/projects/nytimesclone/demo-images/workshop.svg",
+              "caption": "Hand tools hang above a timber bench in a shared workshop.",
+              "copyright": "Demo illustration"
+            }
+          ]
+        },
+        {
+          "item_type": "Article",
+          "uri": "demo:story:workshop-6",
+          "title": "A Textile Class Starts With the Inside Seam",
+          "byline": "By Demo Staff",
+          "created_date": "2025-03-16T09:00:00Z",
+          "url": "#",
+          "abstract": "Students took apart worn garments to see how flat seams and linings were made.",
+          "multimedia": []
+        },
+        {
+          "item_type": "Article",
+          "uri": "demo:story:workshop-7",
+          "title": "What a Shop Can Do With Its Offcuts",
+          "byline": "By Demo Staff",
+          "created_date": "2025-03-17T09:00:00Z",
+          "url": "#",
+          "abstract": "A carpenter offered labeled bins of wood scraps to craft clubs before sending the rest for recycling.",
+          "multimedia": []
+        },
+        {
+          "item_type": "Article",
+          "uri": "demo:story:stage-7",
+          "title": "What Became of the Old Cinema Posters?",
+          "byline": "By Demo Staff",
+          "created_date": "2025-03-17T09:00:00Z",
+          "url": "#",
+          "abstract": "An archivist sorted screen-printed posters from a neighborhood cinema by the ink and paper used to make them.",
+          "multimedia": []
+        }
+      ]
+    },
+    "automobiles": {
+      "results": [
+        {
+          "item_type": "Article",
+          "uri": "demo:story:automobiles",
+          "title": "A Repair Shop Gives Old Dashboards a Second Life",
+          "byline": "By Demo Staff",
+          "created_date": "2025-03-03T10:00:00Z",
+          "url": "#",
+          "abstract": "Apprentices restore broken instruments with salvaged dials and hand-cut lettering.",
+          "multimedia": [
+            {
+              "url": "/projects/nytimesclone/demo-images/workshop.svg",
+              "caption": "Hand tools hang above a timber bench in a shared workshop.",
+              "copyright": "Demo illustration"
+            },
+            {
+              "url": "/projects/nytimesclone/demo-images/workshop.svg",
+              "caption": "Hand tools hang above a timber bench in a shared workshop.",
+              "copyright": "Demo illustration"
+            }
+          ]
+        },
+        {
+          "item_type": "Article",
+          "uri": "demo:story:workshop-5",
+          "title": "The Collectors Who Bring Their Own Screwdrivers",
+          "byline": "By Demo Staff",
+          "created_date": "2025-03-15T09:00:00Z",
+          "url": "#",
+          "abstract": "Restorers meet once a month to compare machines and trade hard-to-find screws and dials.",
+          "multimedia": []
+        },
+        {
+          "item_type": "Article",
+          "uri": "demo:story:workshop-6",
+          "title": "A Textile Class Starts With the Inside Seam",
+          "byline": "By Demo Staff",
+          "created_date": "2025-03-16T09:00:00Z",
+          "url": "#",
+          "abstract": "Students took apart worn garments to see how flat seams and linings were made.",
+          "multimedia": []
+        },
+        {
+          "item_type": "Article",
+          "uri": "demo:story:workshop-3",
+          "title": "One More Season for the Team’s Old Kit",
+          "byline": "By Demo Staff",
+          "created_date": "2025-03-13T09:00:00Z",
+          "url": "#",
+          "abstract": "Players brought their torn jackets and canvas bags to an evening of repairs before opening day.",
+          "multimedia": []
+        },
+        {
+          "item_type": "Article",
+          "uri": "demo:story:main-street-2",
+          "title": "A Budget Hearing Moves onto the Bus Route",
+          "byline": "By Demo Staff",
+          "created_date": "2025-03-12T09:00:00Z",
+          "url": "#",
+          "abstract": "Officials booked a storefront near two stops for a session on sidewalk repairs.",
+          "multimedia": [
+            {
+              "url": "/projects/nytimesclone/demo-images/main-street.svg",
+              "caption": "A neighborhood bus stop stands outside a row of local shops.",
+              "copyright": "Demo illustration"
+            },
+            {
+              "url": "/projects/nytimesclone/demo-images/main-street.svg",
+              "caption": "A neighborhood bus stop stands outside a row of local shops.",
+              "copyright": "Demo illustration"
+            }
+          ]
+        },
+        {
+          "item_type": "Article",
+          "uri": "demo:story:main-street-7",
+          "title": "The Clinic That Moved Two Doors Down",
+          "byline": "By Demo Staff",
+          "created_date": "2025-03-17T09:00:00Z",
+          "url": "#",
+          "abstract": "The new space puts the waiting room, consulting rooms and a sheltered entrance on the same level.",
+          "multimedia": []
+        },
+        {
+          "item_type": "Article",
+          "uri": "demo:story:main-street-5",
+          "title": "Why the Longest Bus Ride Got Shorter",
+          "byline": "By Demo Staff",
+          "created_date": "2025-03-15T09:00:00Z",
+          "url": "#",
+          "abstract": "The operator timed every turn on the route before removing a loop through a delivery yard.",
+          "multimedia": []
+        },
+        {
+          "item_type": "Article",
+          "uri": "demo:story:workshop-7",
+          "title": "What a Shop Can Do With Its Offcuts",
+          "byline": "By Demo Staff",
+          "created_date": "2025-03-17T09:00:00Z",
+          "url": "#",
+          "abstract": "A carpenter offered labeled bins of wood scraps to craft clubs before sending the rest for recycling.",
+          "multimedia": []
+        }
+      ]
+    },
+    "books": {
+      "results": [
+        {
+          "item_type": "Article",
+          "uri": "demo:story:books",
+          "title": "The Return of the Traveling Book Cart",
+          "byline": "By Demo Staff",
+          "created_date": "2025-03-04T10:00:00Z",
+          "url": "#",
+          "abstract": "A librarian takes a cart of short novels to the last stops on an evening bus route.",
+          "multimedia": [
+            {
+              "url": "/projects/nytimesclone/demo-images/reading-room.svg",
+              "caption": "Afternoon light falls across a table and shelves in a public reading room.",
+              "copyright": "Demo illustration"
+            },
+            {
+              "url": "/projects/nytimesclone/demo-images/reading-room.svg",
+              "caption": "Afternoon light falls across a table and shelves in a public reading room.",
+              "copyright": "Demo illustration"
+            }
+          ]
+        },
+        {
+          "item_type": "Article",
+          "uri": "demo:story:reading-room-3",
+          "title": "An Oral History Recorded at the Kitchen Table",
+          "byline": "By Demo Staff",
+          "created_date": "2025-03-13T09:00:00Z",
+          "url": "#",
+          "abstract": "Volunteers are interviewing former market workers and depositing edited transcripts in the town archive.",
+          "multimedia": []
+        },
+        {
+          "item_type": "Article",
+          "uri": "demo:story:reading-room-4",
+          "title": "The Library Shelf Reserved for Unfinished Projects",
+          "byline": "By Demo Staff",
+          "created_date": "2025-03-14T09:00:00Z",
+          "url": "#",
+          "abstract": "Readers can exchange abandoned knitting patterns, half-filled sketchbooks and other work for someone else to finish.",
+          "multimedia": []
+        },
+        {
+          "item_type": "Article",
+          "uri": "demo:story:reading-room-5",
+          "title": "Who Gets to Name a Public Room?",
+          "byline": "By Demo Staff",
+          "created_date": "2025-03-15T09:00:00Z",
+          "url": "#",
+          "abstract": "An advisory group wants library spaces to be named through a transparent nomination process.",
+          "multimedia": []
+        },
+        {
+          "item_type": "Article",
+          "uri": "demo:story:stage-0",
+          "title": "The Small Theater That Kept Its Rehearsal Room",
+          "byline": "By Demo Staff",
+          "created_date": "2025-03-10T09:00:00Z",
+          "url": "#",
+          "abstract": "A group of performers renewed a lease that gives visiting companies two nights a week on the stage.",
+          "multimedia": [
+            {
+              "url": "/projects/nytimesclone/demo-images/stage.svg",
+              "caption": "Two stools sit under a spotlight on the stage of a small theater.",
+              "copyright": "Demo illustration"
+            },
+            {
+              "url": "/projects/nytimesclone/demo-images/stage.svg",
+              "caption": "Two stools sit under a spotlight on the stage of a small theater.",
+              "copyright": "Demo illustration"
+            }
+          ]
+        },
+        {
+          "item_type": "Article",
+          "uri": "demo:story:stage-5",
+          "title": "A Score Rehearsed With the Doors Open",
+          "byline": "By Demo Staff",
+          "created_date": "2025-03-15T09:00:00Z",
+          "url": "#",
+          "abstract": "Neighbors heard the first run-through as musicians adjusted to the echo of a former tram depot.",
+          "multimedia": []
+        },
+        {
+          "item_type": "Article",
+          "uri": "demo:story:stage-6",
+          "title": "A Saturday Class in Stage Lighting",
+          "byline": "By Demo Staff",
+          "created_date": "2025-03-16T09:00:00Z",
+          "url": "#",
+          "abstract": "Students worked in pairs to light the same scene using one lamp and two borrowed reflectors.",
+          "multimedia": []
+        },
+        {
+          "item_type": "Article",
+          "uri": "demo:story:reading-room-7",
+          "title": "A Weekend Course in Making a Book by Hand",
+          "byline": "By Demo Staff",
+          "created_date": "2025-03-17T09:00:00Z",
+          "url": "#",
+          "abstract": "Participants fold paper, sew a binding and leave with a notebook made to fit a coat pocket.",
+          "multimedia": []
+        }
+      ]
+    },
+    "business": {
+      "results": [
+        {
+          "item_type": "Article",
+          "uri": "demo:story:business",
+          "title": "A Bakery Tests the Four-Day Loaf",
+          "byline": "By Demo Staff",
+          "created_date": "2025-03-05T10:00:00Z",
+          "url": "#",
+          "abstract": "The owners of a neighborhood bakery shifted their baking schedule and shared the results at a town meeting.",
+          "multimedia": [
+            {
+              "url": "/projects/nytimesclone/demo-images/main-street.svg",
+              "caption": "A neighborhood bus stop stands outside a row of local shops.",
+              "copyright": "Demo illustration"
+            },
+            {
+              "url": "/projects/nytimesclone/demo-images/main-street.svg",
+              "caption": "A neighborhood bus stop stands outside a row of local shops.",
+              "copyright": "Demo illustration"
+            }
+          ]
+        },
+        {
+          "item_type": "Article",
+          "uri": "demo:story:main-street-4",
+          "title": "The Small Apartments Above the Old Bakery",
+          "byline": "By Demo Staff",
+          "created_date": "2025-03-14T09:00:00Z",
+          "url": "#",
+          "abstract": "A conversion plan keeps room for a ground-floor business and opens the stairwell to daylight.",
+          "multimedia": []
+        },
+        {
+          "item_type": "Article",
+          "uri": "demo:story:main-street-5",
+          "title": "Why the Longest Bus Ride Got Shorter",
+          "byline": "By Demo Staff",
+          "created_date": "2025-03-15T09:00:00Z",
+          "url": "#",
+          "abstract": "The operator timed every turn on the route before removing a loop through a delivery yard.",
+          "multimedia": []
+        },
+        {
+          "item_type": "Article",
+          "uri": "demo:story:main-street-6",
+          "title": "A Street Team Draws Safer Routes to Practice",
+          "byline": "By Demo Staff",
+          "created_date": "2025-03-16T09:00:00Z",
+          "url": "#",
+          "abstract": "Parents and youth coaches marked the crossings they use on the way to the sports field.",
+          "multimedia": []
+        },
+        {
+          "item_type": "Article",
+          "uri": "demo:story:workshop-1",
+          "title": "The Tool Shop Keeps Its Old Price Tags",
+          "byline": "By Demo Staff",
+          "created_date": "2025-03-11T09:00:00Z",
+          "url": "#",
+          "abstract": "An owner cataloged handwritten tags before taking down shelves built by the previous generation.",
+          "multimedia": [
+            {
+              "url": "/projects/nytimesclone/demo-images/workshop.svg",
+              "caption": "Hand tools hang above a timber bench in a shared workshop.",
+              "copyright": "Demo illustration"
+            },
+            {
+              "url": "/projects/nytimesclone/demo-images/workshop.svg",
+              "caption": "Hand tools hang above a timber bench in a shared workshop.",
+              "copyright": "Demo illustration"
+            }
+          ]
+        },
+        {
+          "item_type": "Article",
+          "uri": "demo:story:workshop-6",
+          "title": "A Textile Class Starts With the Inside Seam",
+          "byline": "By Demo Staff",
+          "created_date": "2025-03-16T09:00:00Z",
+          "url": "#",
+          "abstract": "Students took apart worn garments to see how flat seams and linings were made.",
+          "multimedia": []
+        },
+        {
+          "item_type": "Article",
+          "uri": "demo:story:workshop-7",
+          "title": "What a Shop Can Do With Its Offcuts",
+          "byline": "By Demo Staff",
+          "created_date": "2025-03-17T09:00:00Z",
+          "url": "#",
+          "abstract": "A carpenter offered labeled bins of wood scraps to craft clubs before sending the rest for recycling.",
+          "multimedia": []
+        },
+        {
+          "item_type": "Article",
+          "uri": "demo:story:main-street-7",
+          "title": "The Clinic That Moved Two Doors Down",
+          "byline": "By Demo Staff",
+          "created_date": "2025-03-17T09:00:00Z",
+          "url": "#",
+          "abstract": "The new space puts the waiting room, consulting rooms and a sheltered entrance on the same level.",
+          "multimedia": []
+        }
+      ]
+    },
+    "fashion": {
+      "results": [
+        {
+          "item_type": "Article",
+          "uri": "demo:story:fashion",
+          "title": "A Raincoat Designed Around Its Pockets",
+          "byline": "By Demo Staff",
+          "created_date": "2025-03-06T10:00:00Z",
+          "url": "#",
+          "abstract": "A costume maker asked bicycle couriers which tools they reach for in heavy rain.",
+          "multimedia": [
+            {
+              "url": "/projects/nytimesclone/demo-images/workshop.svg",
+              "caption": "Hand tools hang above a timber bench in a shared workshop.",
+              "copyright": "Demo illustration"
+            },
+            {
+              "url": "/projects/nytimesclone/demo-images/workshop.svg",
+              "caption": "Hand tools hang above a timber bench in a shared workshop.",
+              "copyright": "Demo illustration"
+            }
+          ]
+        },
+        {
+          "item_type": "Article",
+          "uri": "demo:story:workshop-5",
+          "title": "The Collectors Who Bring Their Own Screwdrivers",
+          "byline": "By Demo Staff",
+          "created_date": "2025-03-15T09:00:00Z",
+          "url": "#",
+          "abstract": "Restorers meet once a month to compare machines and trade hard-to-find screws and dials.",
+          "multimedia": []
+        },
+        {
+          "item_type": "Article",
+          "uri": "demo:story:workshop-6",
+          "title": "A Textile Class Starts With the Inside Seam",
+          "byline": "By Demo Staff",
+          "created_date": "2025-03-16T09:00:00Z",
+          "url": "#",
+          "abstract": "Students took apart worn garments to see how flat seams and linings were made.",
+          "multimedia": []
+        },
+        {
+          "item_type": "Article",
+          "uri": "demo:story:workshop-3",
+          "title": "One More Season for the Team’s Old Kit",
+          "byline": "By Demo Staff",
+          "created_date": "2025-03-13T09:00:00Z",
+          "url": "#",
+          "abstract": "Players brought their torn jackets and canvas bags to an evening of repairs before opening day.",
+          "multimedia": []
+        },
+        {
+          "item_type": "Article",
+          "uri": "demo:story:stage-2",
+          "title": "A Film Night for the People Who Work Late",
+          "byline": "By Demo Staff",
+          "created_date": "2025-03-12T09:00:00Z",
+          "url": "#",
+          "abstract": "A student group has added a second screening to its program of short comedies.",
+          "multimedia": [
+            {
+              "url": "/projects/nytimesclone/demo-images/stage.svg",
+              "caption": "Two stools sit under a spotlight on the stage of a small theater.",
+              "copyright": "Demo illustration"
+            },
+            {
+              "url": "/projects/nytimesclone/demo-images/stage.svg",
+              "caption": "Two stools sit under a spotlight on the stage of a small theater.",
+              "copyright": "Demo illustration"
+            }
+          ]
+        },
+        {
+          "item_type": "Article",
+          "uri": "demo:story:stage-7",
+          "title": "What Became of the Old Cinema Posters?",
+          "byline": "By Demo Staff",
+          "created_date": "2025-03-17T09:00:00Z",
+          "url": "#",
+          "abstract": "An archivist sorted screen-printed posters from a neighborhood cinema by the ink and paper used to make them.",
+          "multimedia": []
+        },
+        {
+          "item_type": "Article",
+          "uri": "demo:story:stage-5",
+          "title": "A Score Rehearsed With the Doors Open",
+          "byline": "By Demo Staff",
+          "created_date": "2025-03-15T09:00:00Z",
+          "url": "#",
+          "abstract": "Neighbors heard the first run-through as musicians adjusted to the echo of a former tram depot.",
+          "multimedia": []
+        },
+        {
+          "item_type": "Article",
+          "uri": "demo:story:workshop-7",
+          "title": "What a Shop Can Do With Its Offcuts",
+          "byline": "By Demo Staff",
+          "created_date": "2025-03-17T09:00:00Z",
+          "url": "#",
+          "abstract": "A carpenter offered labeled bins of wood scraps to craft clubs before sending the rest for recycling.",
+          "multimedia": []
+        }
+      ]
+    },
+    "food": {
+      "results": [
+        {
+          "item_type": "Article",
+          "uri": "demo:story:food",
+          "title": "The Orchard That Trades Fruit for Recipes",
+          "byline": "By Demo Staff",
+          "created_date": "2025-03-07T10:00:00Z",
+          "url": "#",
+          "abstract": "Visitors bring handwritten recipes in exchange for small crates of late-season pears.",
+          "multimedia": [
+            {
+              "url": "/projects/nytimesclone/demo-images/greenhouse.svg",
+              "caption": "Rows of seedlings grow under the glass of a community greenhouse.",
+              "copyright": "Demo illustration"
+            },
+            {
+              "url": "/projects/nytimesclone/demo-images/greenhouse.svg",
+              "caption": "Rows of seedlings grow under the glass of a community greenhouse.",
+              "copyright": "Demo illustration"
+            }
+          ]
+        },
+        {
+          "item_type": "Article",
+          "uri": "demo:story:greenhouse-3",
+          "title": "A Garden Bench Designed for a Longer Rest",
+          "byline": "By Demo Staff",
+          "created_date": "2025-03-13T09:00:00Z",
+          "url": "#",
+          "abstract": "Older volunteers tested sample seats at three heights and asked for backrests near the busiest paths.",
+          "multimedia": []
+        },
+        {
+          "item_type": "Article",
+          "uri": "demo:story:greenhouse-4",
+          "title": "An Orchard Saves Room for Late Bloomers",
+          "byline": "By Demo Staff",
+          "created_date": "2025-03-14T09:00:00Z",
+          "url": "#",
+          "abstract": "Growers set aside a narrow row to compare trees that flower after the last frost.",
+          "multimedia": []
+        },
+        {
+          "item_type": "Article",
+          "uri": "demo:story:greenhouse-5",
+          "title": "After the Last Tomato, a Shared Supper",
+          "byline": "By Demo Staff",
+          "created_date": "2025-03-15T09:00:00Z",
+          "url": "#",
+          "abstract": "Cooks made a neighborhood meal from the last ripe vegetables and saved the seeds for next year.",
+          "multimedia": []
+        },
+        {
+          "item_type": "Article",
+          "uri": "demo:story:main-street-0",
+          "title": "A Bus Stop Returns to the Shopping Street",
+          "byline": "By Demo Staff",
+          "created_date": "2025-03-10T09:00:00Z",
+          "url": "#",
+          "abstract": "The operator shifted the stop back one block after residents flagged a crossing with a short signal.",
+          "multimedia": [
+            {
+              "url": "/projects/nytimesclone/demo-images/main-street.svg",
+              "caption": "A neighborhood bus stop stands outside a row of local shops.",
+              "copyright": "Demo illustration"
+            },
+            {
+              "url": "/projects/nytimesclone/demo-images/main-street.svg",
+              "caption": "A neighborhood bus stop stands outside a row of local shops.",
+              "copyright": "Demo illustration"
+            }
+          ]
+        },
+        {
+          "item_type": "Article",
+          "uri": "demo:story:main-street-5",
+          "title": "Why the Longest Bus Ride Got Shorter",
+          "byline": "By Demo Staff",
+          "created_date": "2025-03-15T09:00:00Z",
+          "url": "#",
+          "abstract": "The operator timed every turn on the route before removing a loop through a delivery yard.",
+          "multimedia": []
+        },
+        {
+          "item_type": "Article",
+          "uri": "demo:story:main-street-6",
+          "title": "A Street Team Draws Safer Routes to Practice",
+          "byline": "By Demo Staff",
+          "created_date": "2025-03-16T09:00:00Z",
+          "url": "#",
+          "abstract": "Parents and youth coaches marked the crossings they use on the way to the sports field.",
+          "multimedia": []
+        },
+        {
+          "item_type": "Article",
+          "uri": "demo:story:greenhouse-7",
+          "title": "A School Kitchen Tries a Different Lunch Calendar",
+          "byline": "By Demo Staff",
+          "created_date": "2025-03-17T09:00:00Z",
+          "url": "#",
+          "abstract": "The staff matched its menu to the harvest schedule and trialed two new lentil recipes with students.",
+          "multimedia": []
+        }
+      ]
+    },
+    "health": {
+      "results": [
+        {
+          "item_type": "Article",
+          "uri": "demo:story:health",
+          "title": "A Clinic Opens a Quiet Waiting Room",
+          "byline": "By Demo Staff",
+          "created_date": "2025-03-08T10:00:00Z",
+          "url": "#",
+          "abstract": "A community clinic offers a low-light room and lets patients check in on paper.",
+          "multimedia": [
+            {
+              "url": "/projects/nytimesclone/demo-images/main-street.svg",
+              "caption": "A neighborhood bus stop stands outside a row of local shops.",
+              "copyright": "Demo illustration"
+            },
+            {
+              "url": "/projects/nytimesclone/demo-images/main-street.svg",
+              "caption": "A neighborhood bus stop stands outside a row of local shops.",
+              "copyright": "Demo illustration"
+            }
+          ]
+        },
+        {
+          "item_type": "Article",
+          "uri": "demo:story:main-street-4",
+          "title": "The Small Apartments Above the Old Bakery",
+          "byline": "By Demo Staff",
+          "created_date": "2025-03-14T09:00:00Z",
+          "url": "#",
+          "abstract": "A conversion plan keeps room for a ground-floor business and opens the stairwell to daylight.",
+          "multimedia": []
+        },
+        {
+          "item_type": "Article",
+          "uri": "demo:story:main-street-5",
+          "title": "Why the Longest Bus Ride Got Shorter",
+          "byline": "By Demo Staff",
+          "created_date": "2025-03-15T09:00:00Z",
+          "url": "#",
+          "abstract": "The operator timed every turn on the route before removing a loop through a delivery yard.",
+          "multimedia": []
+        },
+        {
+          "item_type": "Article",
+          "uri": "demo:story:main-street-6",
+          "title": "A Street Team Draws Safer Routes to Practice",
+          "byline": "By Demo Staff",
+          "created_date": "2025-03-16T09:00:00Z",
+          "url": "#",
+          "abstract": "Parents and youth coaches marked the crossings they use on the way to the sports field.",
+          "multimedia": []
+        },
+        {
+          "item_type": "Article",
+          "uri": "demo:story:greenhouse-1",
+          "title": "The Greenhouse Opens before the Street Market",
+          "byline": "By Demo Staff",
+          "created_date": "2025-03-11T09:00:00Z",
+          "url": "#",
+          "abstract": "Bakers and cooks can reserve herbs online, then collect them at the gate before setting up their stalls.",
+          "multimedia": [
+            {
+              "url": "/projects/nytimesclone/demo-images/greenhouse.svg",
+              "caption": "Rows of seedlings grow under the glass of a community greenhouse.",
+              "copyright": "Demo illustration"
+            },
+            {
+              "url": "/projects/nytimesclone/demo-images/greenhouse.svg",
+              "caption": "Rows of seedlings grow under the glass of a community greenhouse.",
+              "copyright": "Demo illustration"
+            }
+          ]
+        },
+        {
+          "item_type": "Article",
+          "uri": "demo:story:greenhouse-6",
+          "title": "What the Bees Found on the Roof",
+          "byline": "By Demo Staff",
+          "created_date": "2025-03-16T09:00:00Z",
+          "url": "#",
+          "abstract": "A survey of a rooftop garden found that two small patches supplied most of its recorded insect visits.",
+          "multimedia": []
+        },
+        {
+          "item_type": "Article",
+          "uri": "demo:story:greenhouse-7",
+          "title": "A School Kitchen Tries a Different Lunch Calendar",
+          "byline": "By Demo Staff",
+          "created_date": "2025-03-17T09:00:00Z",
+          "url": "#",
+          "abstract": "The staff matched its menu to the harvest schedule and trialed two new lentil recipes with students.",
+          "multimedia": []
+        },
+        {
+          "item_type": "Article",
+          "uri": "demo:story:main-street-7",
+          "title": "The Clinic That Moved Two Doors Down",
+          "byline": "By Demo Staff",
+          "created_date": "2025-03-17T09:00:00Z",
+          "url": "#",
+          "abstract": "The new space puts the waiting room, consulting rooms and a sheltered entrance on the same level.",
+          "multimedia": []
+        }
+      ]
+    },
+    "insider": {
+      "results": [
+        {
+          "item_type": "Article",
+          "uri": "demo:story:insider",
+          "title": "How a Village Newsletter Checks Its Maps",
+          "byline": "By Demo Staff",
+          "created_date": "2025-03-09T10:00:00Z",
+          "url": "#",
+          "abstract": "Two volunteer editors walk disputed routes before printing directions for readers.",
+          "multimedia": [
+            {
+              "url": "/projects/nytimesclone/demo-images/reading-room.svg",
+              "caption": "Afternoon light falls across a table and shelves in a public reading room.",
+              "copyright": "Demo illustration"
+            },
+            {
+              "url": "/projects/nytimesclone/demo-images/reading-room.svg",
+              "caption": "Afternoon light falls across a table and shelves in a public reading room.",
+              "copyright": "Demo illustration"
+            }
+          ]
+        },
+        {
+          "item_type": "Article",
+          "uri": "demo:story:reading-room-5",
+          "title": "Who Gets to Name a Public Room?",
+          "byline": "By Demo Staff",
+          "created_date": "2025-03-15T09:00:00Z",
+          "url": "#",
+          "abstract": "An advisory group wants library spaces to be named through a transparent nomination process.",
+          "multimedia": []
+        },
+        {
+          "item_type": "Article",
+          "uri": "demo:story:reading-room-6",
+          "title": "The Essay Club Meets Without a Syllabus",
+          "byline": "By Demo Staff",
+          "created_date": "2025-03-16T09:00:00Z",
+          "url": "#",
+          "abstract": "Members spend each session reading a single piece aloud before they discuss what to bring next time.",
+          "multimedia": []
+        },
+        {
+          "item_type": "Article",
+          "uri": "demo:story:reading-room-3",
+          "title": "An Oral History Recorded at the Kitchen Table",
+          "byline": "By Demo Staff",
+          "created_date": "2025-03-13T09:00:00Z",
+          "url": "#",
+          "abstract": "Volunteers are interviewing former market workers and depositing edited transcripts in the town archive.",
+          "multimedia": []
+        },
+        {
+          "item_type": "Article",
+          "uri": "demo:story:main-street-2",
+          "title": "A Budget Hearing Moves onto the Bus Route",
+          "byline": "By Demo Staff",
+          "created_date": "2025-03-12T09:00:00Z",
+          "url": "#",
+          "abstract": "Officials booked a storefront near two stops for a session on sidewalk repairs.",
+          "multimedia": [
+            {
+              "url": "/projects/nytimesclone/demo-images/main-street.svg",
+              "caption": "A neighborhood bus stop stands outside a row of local shops.",
+              "copyright": "Demo illustration"
+            },
+            {
+              "url": "/projects/nytimesclone/demo-images/main-street.svg",
+              "caption": "A neighborhood bus stop stands outside a row of local shops.",
+              "copyright": "Demo illustration"
+            }
+          ]
+        },
+        {
+          "item_type": "Article",
+          "uri": "demo:story:main-street-7",
+          "title": "The Clinic That Moved Two Doors Down",
+          "byline": "By Demo Staff",
+          "created_date": "2025-03-17T09:00:00Z",
+          "url": "#",
+          "abstract": "The new space puts the waiting room, consulting rooms and a sheltered entrance on the same level.",
+          "multimedia": []
+        },
+        {
+          "item_type": "Article",
+          "uri": "demo:story:main-street-5",
+          "title": "Why the Longest Bus Ride Got Shorter",
+          "byline": "By Demo Staff",
+          "created_date": "2025-03-15T09:00:00Z",
+          "url": "#",
+          "abstract": "The operator timed every turn on the route before removing a loop through a delivery yard.",
+          "multimedia": []
+        },
+        {
+          "item_type": "Article",
+          "uri": "demo:story:reading-room-7",
+          "title": "A Weekend Course in Making a Book by Hand",
+          "byline": "By Demo Staff",
+          "created_date": "2025-03-17T09:00:00Z",
+          "url": "#",
+          "abstract": "Participants fold paper, sew a binding and leave with a notebook made to fit a coat pocket.",
+          "multimedia": []
+        }
+      ]
+    },
+    "magazine": {
+      "results": [
+        {
+          "item_type": "Article",
+          "uri": "demo:story:magazine",
+          "title": "The People Who Wind the Town Clocks",
+          "byline": "By Demo Staff",
+          "created_date": "2025-03-10T10:00:00Z",
+          "url": "#",
+          "abstract": "A retired machinist keeps a notebook of spring lengths, missing keys and slow-running clocks.",
+          "multimedia": [
+            {
+              "url": "/projects/nytimesclone/demo-images/workshop.svg",
+              "caption": "Hand tools hang above a timber bench in a shared workshop.",
+              "copyright": "Demo illustration"
+            },
+            {
+              "url": "/projects/nytimesclone/demo-images/workshop.svg",
+              "caption": "Hand tools hang above a timber bench in a shared workshop.",
+              "copyright": "Demo illustration"
+            }
+          ]
+        },
+        {
+          "item_type": "Article",
+          "uri": "demo:story:workshop-3",
+          "title": "One More Season for the Team’s Old Kit",
+          "byline": "By Demo Staff",
+          "created_date": "2025-03-13T09:00:00Z",
+          "url": "#",
+          "abstract": "Players brought their torn jackets and canvas bags to an evening of repairs before opening day.",
+          "multimedia": []
+        },
+        {
+          "item_type": "Article",
+          "uri": "demo:story:workshop-4",
+          "title": "A Shared Workshop Moves Into the Empty Storefront",
+          "byline": "By Demo Staff",
+          "created_date": "2025-03-14T09:00:00Z",
+          "url": "#",
+          "abstract": "The lease sets aside two afternoons for supervised classes and free tool loans.",
+          "multimedia": []
+        },
+        {
+          "item_type": "Article",
+          "uri": "demo:story:workshop-5",
+          "title": "The Collectors Who Bring Their Own Screwdrivers",
+          "byline": "By Demo Staff",
+          "created_date": "2025-03-15T09:00:00Z",
+          "url": "#",
+          "abstract": "Restorers meet once a month to compare machines and trade hard-to-find screws and dials.",
+          "multimedia": []
+        },
+        {
+          "item_type": "Article",
+          "uri": "demo:story:reading-room-0",
+          "title": "The Reading Room Stays Open an Hour Longer",
+          "byline": "By Demo Staff",
+          "created_date": "2025-03-10T09:00:00Z",
+          "url": "#",
+          "abstract": "A pilot adds evening hours twice a week after a survey of commuters and students.",
+          "multimedia": [
+            {
+              "url": "/projects/nytimesclone/demo-images/reading-room.svg",
+              "caption": "Afternoon light falls across a table and shelves in a public reading room.",
+              "copyright": "Demo illustration"
+            },
+            {
+              "url": "/projects/nytimesclone/demo-images/reading-room.svg",
+              "caption": "Afternoon light falls across a table and shelves in a public reading room.",
+              "copyright": "Demo illustration"
+            }
+          ]
+        },
+        {
+          "item_type": "Article",
+          "uri": "demo:story:reading-room-5",
+          "title": "Who Gets to Name a Public Room?",
+          "byline": "By Demo Staff",
+          "created_date": "2025-03-15T09:00:00Z",
+          "url": "#",
+          "abstract": "An advisory group wants library spaces to be named through a transparent nomination process.",
+          "multimedia": []
+        },
+        {
+          "item_type": "Article",
+          "uri": "demo:story:reading-room-6",
+          "title": "The Essay Club Meets Without a Syllabus",
+          "byline": "By Demo Staff",
+          "created_date": "2025-03-16T09:00:00Z",
+          "url": "#",
+          "abstract": "Members spend each session reading a single piece aloud before they discuss what to bring next time.",
+          "multimedia": []
+        },
+        {
+          "item_type": "Article",
+          "uri": "demo:story:workshop-7",
+          "title": "What a Shop Can Do With Its Offcuts",
+          "byline": "By Demo Staff",
+          "created_date": "2025-03-17T09:00:00Z",
+          "url": "#",
+          "abstract": "A carpenter offered labeled bins of wood scraps to craft clubs before sending the rest for recycling.",
+          "multimedia": []
+        }
+      ]
+    },
+    "movies": {
+      "results": [
+        {
+          "item_type": "Article",
+          "uri": "demo:story:movies",
+          "title": "A Silent Film Gets a New Score",
+          "byline": "By Demo Staff",
+          "created_date": "2025-03-11T10:00:00Z",
+          "url": "#",
+          "abstract": "Three music students used recorded tram bells to accompany a short film at an outdoor screening.",
+          "multimedia": [
+            {
+              "url": "/projects/nytimesclone/demo-images/stage.svg",
+              "caption": "Two stools sit under a spotlight on the stage of a small theater.",
+              "copyright": "Demo illustration"
+            },
+            {
+              "url": "/projects/nytimesclone/demo-images/stage.svg",
+              "caption": "Two stools sit under a spotlight on the stage of a small theater.",
+              "copyright": "Demo illustration"
+            }
+          ]
+        },
+        {
+          "item_type": "Article",
+          "uri": "demo:story:stage-4",
+          "title": "Two Stools and a Spotlight",
+          "byline": "By Demo Staff",
+          "created_date": "2025-03-14T09:00:00Z",
+          "url": "#",
+          "abstract": "A company pared down its set for a tour of libraries and community halls.",
+          "multimedia": []
+        },
+        {
+          "item_type": "Article",
+          "uri": "demo:story:stage-5",
+          "title": "A Score Rehearsed With the Doors Open",
+          "byline": "By Demo Staff",
+          "created_date": "2025-03-15T09:00:00Z",
+          "url": "#",
+          "abstract": "Neighbors heard the first run-through as musicians adjusted to the echo of a former tram depot.",
+          "multimedia": []
+        },
+        {
+          "item_type": "Article",
+          "uri": "demo:story:stage-6",
+          "title": "A Saturday Class in Stage Lighting",
+          "byline": "By Demo Staff",
+          "created_date": "2025-03-16T09:00:00Z",
+          "url": "#",
+          "abstract": "Students worked in pairs to light the same scene using one lamp and two borrowed reflectors.",
+          "multimedia": []
+        },
+        {
+          "item_type": "Article",
+          "uri": "demo:story:reading-room-1",
+          "title": "A Map of the Town’s Lost Footpaths",
+          "byline": "By Demo Staff",
+          "created_date": "2025-03-11T09:00:00Z",
+          "url": "#",
+          "abstract": "A librarian traces vanished shortcuts through school essays, deeds and penciled notes on old maps.",
+          "multimedia": [
+            {
+              "url": "/projects/nytimesclone/demo-images/reading-room.svg",
+              "caption": "Afternoon light falls across a table and shelves in a public reading room.",
+              "copyright": "Demo illustration"
+            },
+            {
+              "url": "/projects/nytimesclone/demo-images/reading-room.svg",
+              "caption": "Afternoon light falls across a table and shelves in a public reading room.",
+              "copyright": "Demo illustration"
+            }
+          ]
+        },
+        {
+          "item_type": "Article",
+          "uri": "demo:story:reading-room-6",
+          "title": "The Essay Club Meets Without a Syllabus",
+          "byline": "By Demo Staff",
+          "created_date": "2025-03-16T09:00:00Z",
+          "url": "#",
+          "abstract": "Members spend each session reading a single piece aloud before they discuss what to bring next time.",
+          "multimedia": []
+        },
+        {
+          "item_type": "Article",
+          "uri": "demo:story:reading-room-7",
+          "title": "A Weekend Course in Making a Book by Hand",
+          "byline": "By Demo Staff",
+          "created_date": "2025-03-17T09:00:00Z",
+          "url": "#",
+          "abstract": "Participants fold paper, sew a binding and leave with a notebook made to fit a coat pocket.",
+          "multimedia": []
+        },
+        {
+          "item_type": "Article",
+          "uri": "demo:story:stage-7",
+          "title": "What Became of the Old Cinema Posters?",
+          "byline": "By Demo Staff",
+          "created_date": "2025-03-17T09:00:00Z",
+          "url": "#",
+          "abstract": "An archivist sorted screen-printed posters from a neighborhood cinema by the ink and paper used to make them.",
+          "multimedia": []
+        }
+      ]
+    },
+    "nyregion": {
+      "results": [
+        {
+          "item_type": "Article",
+          "uri": "demo:story:nyregion",
+          "title": "A Queens Block Builds a Tool Library",
+          "byline": "By Demo Staff",
+          "created_date": "2025-03-12T10:00:00Z",
+          "url": "#",
+          "abstract": "Neighbors filled a vacant storefront with ladders, folding tables and sewing machines available to borrow.",
+          "multimedia": [
+            {
+              "url": "/projects/nytimesclone/demo-images/main-street.svg",
+              "caption": "A neighborhood bus stop stands outside a row of local shops.",
+              "copyright": "Demo illustration"
+            },
+            {
+              "url": "/projects/nytimesclone/demo-images/main-street.svg",
+              "caption": "A neighborhood bus stop stands outside a row of local shops.",
+              "copyright": "Demo illustration"
+            }
+          ]
+        },
+        {
+          "item_type": "Article",
+          "uri": "demo:story:main-street-5",
+          "title": "Why the Longest Bus Ride Got Shorter",
+          "byline": "By Demo Staff",
+          "created_date": "2025-03-15T09:00:00Z",
+          "url": "#",
+          "abstract": "The operator timed every turn on the route before removing a loop through a delivery yard.",
+          "multimedia": []
+        },
+        {
+          "item_type": "Article",
+          "uri": "demo:story:main-street-6",
+          "title": "A Street Team Draws Safer Routes to Practice",
+          "byline": "By Demo Staff",
+          "created_date": "2025-03-16T09:00:00Z",
+          "url": "#",
+          "abstract": "Parents and youth coaches marked the crossings they use on the way to the sports field.",
+          "multimedia": []
+        },
+        {
+          "item_type": "Article",
+          "uri": "demo:story:main-street-3",
+          "title": "Counting Shoppers at Three Times of Day",
+          "byline": "By Demo Staff",
+          "created_date": "2025-03-13T09:00:00Z",
+          "url": "#",
+          "abstract": "Volunteers compared foot traffic on a market morning, a school afternoon and a rainy evening.",
+          "multimedia": []
+        },
+        {
+          "item_type": "Article",
+          "uri": "demo:story:workshop-2",
+          "title": "An Apprentice Makes the Last Part by Hand",
+          "byline": "By Demo Staff",
+          "created_date": "2025-03-12T09:00:00Z",
+          "url": "#",
+          "abstract": "A trainee cut a replacement latch after the original turned out to be too small for a catalog part.",
+          "multimedia": [
+            {
+              "url": "/projects/nytimesclone/demo-images/workshop.svg",
+              "caption": "Hand tools hang above a timber bench in a shared workshop.",
+              "copyright": "Demo illustration"
+            },
+            {
+              "url": "/projects/nytimesclone/demo-images/workshop.svg",
+              "caption": "Hand tools hang above a timber bench in a shared workshop.",
+              "copyright": "Demo illustration"
+            }
+          ]
+        },
+        {
+          "item_type": "Article",
+          "uri": "demo:story:workshop-7",
+          "title": "What a Shop Can Do With Its Offcuts",
+          "byline": "By Demo Staff",
+          "created_date": "2025-03-17T09:00:00Z",
+          "url": "#",
+          "abstract": "A carpenter offered labeled bins of wood scraps to craft clubs before sending the rest for recycling.",
+          "multimedia": []
+        },
+        {
+          "item_type": "Article",
+          "uri": "demo:story:workshop-5",
+          "title": "The Collectors Who Bring Their Own Screwdrivers",
+          "byline": "By Demo Staff",
+          "created_date": "2025-03-15T09:00:00Z",
+          "url": "#",
+          "abstract": "Restorers meet once a month to compare machines and trade hard-to-find screws and dials.",
+          "multimedia": []
+        },
+        {
+          "item_type": "Article",
+          "uri": "demo:story:main-street-7",
+          "title": "The Clinic That Moved Two Doors Down",
+          "byline": "By Demo Staff",
+          "created_date": "2025-03-17T09:00:00Z",
+          "url": "#",
+          "abstract": "The new space puts the waiting room, consulting rooms and a sheltered entrance on the same level.",
+          "multimedia": []
+        }
+      ]
+    },
+    "obituaries": {
+      "results": [
+        {
+          "item_type": "Article",
+          "uri": "demo:story:obituaries",
+          "title": "Mara Flint, Keeper of the Hilltop Weather Logs, Dies at 88",
+          "byline": "By Demo Staff",
+          "created_date": "2025-03-13T10:00:00Z",
+          "url": "#",
+          "abstract": "For four decades, Flint recorded rainfall in blue notebooks that now belong to the village library.",
+          "multimedia": [
+            {
+              "url": "/projects/nytimesclone/demo-images/reading-room.svg",
+              "caption": "Afternoon light falls across a table and shelves in a public reading room.",
+              "copyright": "Demo illustration"
+            },
+            {
+              "url": "/projects/nytimesclone/demo-images/reading-room.svg",
+              "caption": "Afternoon light falls across a table and shelves in a public reading room.",
+              "copyright": "Demo illustration"
+            }
+          ]
+        },
+        {
+          "item_type": "Article",
+          "uri": "demo:story:reading-room-3",
+          "title": "An Oral History Recorded at the Kitchen Table",
+          "byline": "By Demo Staff",
+          "created_date": "2025-03-13T09:00:00Z",
+          "url": "#",
+          "abstract": "Volunteers are interviewing former market workers and depositing edited transcripts in the town archive.",
+          "multimedia": []
+        },
+        {
+          "item_type": "Article",
+          "uri": "demo:story:reading-room-4",
+          "title": "The Library Shelf Reserved for Unfinished Projects",
+          "byline": "By Demo Staff",
+          "created_date": "2025-03-14T09:00:00Z",
+          "url": "#",
+          "abstract": "Readers can exchange abandoned knitting patterns, half-filled sketchbooks and other work for someone else to finish.",
+          "multimedia": []
+        },
+        {
+          "item_type": "Article",
+          "uri": "demo:story:reading-room-5",
+          "title": "Who Gets to Name a Public Room?",
+          "byline": "By Demo Staff",
+          "created_date": "2025-03-15T09:00:00Z",
+          "url": "#",
+          "abstract": "An advisory group wants library spaces to be named through a transparent nomination process.",
+          "multimedia": []
+        },
+        {
+          "item_type": "Article",
+          "uri": "demo:story:greenhouse-0",
+          "title": "An Empty Lot Becomes a Seedling Nursery",
+          "byline": "By Demo Staff",
+          "created_date": "2025-03-10T09:00:00Z",
+          "url": "#",
+          "abstract": "Garden volunteers built a low-cost greenhouse where schools can pick up plants for spring beds.",
+          "multimedia": [
+            {
+              "url": "/projects/nytimesclone/demo-images/greenhouse.svg",
+              "caption": "Rows of seedlings grow under the glass of a community greenhouse.",
+              "copyright": "Demo illustration"
+            },
+            {
+              "url": "/projects/nytimesclone/demo-images/greenhouse.svg",
+              "caption": "Rows of seedlings grow under the glass of a community greenhouse.",
+              "copyright": "Demo illustration"
+            }
+          ]
+        },
+        {
+          "item_type": "Article",
+          "uri": "demo:story:greenhouse-5",
+          "title": "After the Last Tomato, a Shared Supper",
+          "byline": "By Demo Staff",
+          "created_date": "2025-03-15T09:00:00Z",
+          "url": "#",
+          "abstract": "Cooks made a neighborhood meal from the last ripe vegetables and saved the seeds for next year.",
+          "multimedia": []
+        },
+        {
+          "item_type": "Article",
+          "uri": "demo:story:greenhouse-6",
+          "title": "What the Bees Found on the Roof",
+          "byline": "By Demo Staff",
+          "created_date": "2025-03-16T09:00:00Z",
+          "url": "#",
+          "abstract": "A survey of a rooftop garden found that two small patches supplied most of its recorded insect visits.",
+          "multimedia": []
+        },
+        {
+          "item_type": "Article",
+          "uri": "demo:story:reading-room-7",
+          "title": "A Weekend Course in Making a Book by Hand",
+          "byline": "By Demo Staff",
+          "created_date": "2025-03-17T09:00:00Z",
+          "url": "#",
+          "abstract": "Participants fold paper, sew a binding and leave with a notebook made to fit a coat pocket.",
+          "multimedia": []
+        }
+      ]
+    },
+    "opinion": {
+      "results": [
+        {
+          "item_type": "Article",
+          "uri": "demo:story:opinion",
+          "title": "Give the Public Bench a Better View",
+          "byline": "By Demo Staff",
+          "created_date": "2025-03-14T10:00:00Z",
+          "url": "#",
+          "abstract": "A landscape designer makes the case for visiting a proposed bench site at different hours of the day.",
+          "multimedia": [
+            {
+              "url": "/projects/nytimesclone/demo-images/main-street.svg",
+              "caption": "A neighborhood bus stop stands outside a row of local shops.",
+              "copyright": "Demo illustration"
+            },
+            {
+              "url": "/projects/nytimesclone/demo-images/main-street.svg",
+              "caption": "A neighborhood bus stop stands outside a row of local shops.",
+              "copyright": "Demo illustration"
+            }
+          ]
+        },
+        {
+          "item_type": "Article",
+          "uri": "demo:story:main-street-4",
+          "title": "The Small Apartments Above the Old Bakery",
+          "byline": "By Demo Staff",
+          "created_date": "2025-03-14T09:00:00Z",
+          "url": "#",
+          "abstract": "A conversion plan keeps room for a ground-floor business and opens the stairwell to daylight.",
+          "multimedia": []
+        },
+        {
+          "item_type": "Article",
+          "uri": "demo:story:main-street-5",
+          "title": "Why the Longest Bus Ride Got Shorter",
+          "byline": "By Demo Staff",
+          "created_date": "2025-03-15T09:00:00Z",
+          "url": "#",
+          "abstract": "The operator timed every turn on the route before removing a loop through a delivery yard.",
+          "multimedia": []
+        },
+        {
+          "item_type": "Article",
+          "uri": "demo:story:main-street-6",
+          "title": "A Street Team Draws Safer Routes to Practice",
+          "byline": "By Demo Staff",
+          "created_date": "2025-03-16T09:00:00Z",
+          "url": "#",
+          "abstract": "Parents and youth coaches marked the crossings they use on the way to the sports field.",
+          "multimedia": []
+        },
+        {
+          "item_type": "Article",
+          "uri": "demo:story:reading-room-1",
+          "title": "A Map of the Town’s Lost Footpaths",
+          "byline": "By Demo Staff",
+          "created_date": "2025-03-11T09:00:00Z",
+          "url": "#",
+          "abstract": "A librarian traces vanished shortcuts through school essays, deeds and penciled notes on old maps.",
+          "multimedia": [
+            {
+              "url": "/projects/nytimesclone/demo-images/reading-room.svg",
+              "caption": "Afternoon light falls across a table and shelves in a public reading room.",
+              "copyright": "Demo illustration"
+            },
+            {
+              "url": "/projects/nytimesclone/demo-images/reading-room.svg",
+              "caption": "Afternoon light falls across a table and shelves in a public reading room.",
+              "copyright": "Demo illustration"
+            }
+          ]
+        },
+        {
+          "item_type": "Article",
+          "uri": "demo:story:reading-room-6",
+          "title": "The Essay Club Meets Without a Syllabus",
+          "byline": "By Demo Staff",
+          "created_date": "2025-03-16T09:00:00Z",
+          "url": "#",
+          "abstract": "Members spend each session reading a single piece aloud before they discuss what to bring next time.",
+          "multimedia": []
+        },
+        {
+          "item_type": "Article",
+          "uri": "demo:story:reading-room-7",
+          "title": "A Weekend Course in Making a Book by Hand",
+          "byline": "By Demo Staff",
+          "created_date": "2025-03-17T09:00:00Z",
+          "url": "#",
+          "abstract": "Participants fold paper, sew a binding and leave with a notebook made to fit a coat pocket.",
+          "multimedia": []
+        },
+        {
+          "item_type": "Article",
+          "uri": "demo:story:main-street-7",
+          "title": "The Clinic That Moved Two Doors Down",
+          "byline": "By Demo Staff",
+          "created_date": "2025-03-17T09:00:00Z",
+          "url": "#",
+          "abstract": "The new space puts the waiting room, consulting rooms and a sheltered entrance on the same level.",
+          "multimedia": []
+        }
+      ]
+    },
+    "politics": {
+      "results": [
+        {
+          "item_type": "Article",
+          "uri": "demo:story:politics",
+          "title": "Mock Council Sessions Move Into the Library",
+          "byline": "By Demo Staff",
+          "created_date": "2025-03-15T10:00:00Z",
+          "url": "#",
+          "abstract": "Students learn to read a municipal budget by debating a fictional bridge repair.",
+          "multimedia": [
+            {
+              "url": "/projects/nytimesclone/demo-images/main-street.svg",
+              "caption": "A neighborhood bus stop stands outside a row of local shops.",
+              "copyright": "Demo illustration"
+            },
+            {
+              "url": "/projects/nytimesclone/demo-images/main-street.svg",
+              "caption": "A neighborhood bus stop stands outside a row of local shops.",
+              "copyright": "Demo illustration"
+            }
+          ]
+        },
+        {
+          "item_type": "Article",
+          "uri": "demo:story:main-street-5",
+          "title": "Why the Longest Bus Ride Got Shorter",
+          "byline": "By Demo Staff",
+          "created_date": "2025-03-15T09:00:00Z",
+          "url": "#",
+          "abstract": "The operator timed every turn on the route before removing a loop through a delivery yard.",
+          "multimedia": []
+        },
+        {
+          "item_type": "Article",
+          "uri": "demo:story:main-street-6",
+          "title": "A Street Team Draws Safer Routes to Practice",
+          "byline": "By Demo Staff",
+          "created_date": "2025-03-16T09:00:00Z",
+          "url": "#",
+          "abstract": "Parents and youth coaches marked the crossings they use on the way to the sports field.",
+          "multimedia": []
+        },
+        {
+          "item_type": "Article",
+          "uri": "demo:story:main-street-3",
+          "title": "Counting Shoppers at Three Times of Day",
+          "byline": "By Demo Staff",
+          "created_date": "2025-03-13T09:00:00Z",
+          "url": "#",
+          "abstract": "Volunteers compared foot traffic on a market morning, a school afternoon and a rainy evening.",
+          "multimedia": []
+        },
+        {
+          "item_type": "Article",
+          "uri": "demo:story:reading-room-2",
+          "title": "The Small Press That Prints in Batches of Fifty",
+          "byline": "By Demo Staff",
+          "created_date": "2025-03-12T09:00:00Z",
+          "url": "#",
+          "abstract": "A publisher is testing shorter runs to keep more local writers in print.",
+          "multimedia": [
+            {
+              "url": "/projects/nytimesclone/demo-images/reading-room.svg",
+              "caption": "Afternoon light falls across a table and shelves in a public reading room.",
+              "copyright": "Demo illustration"
+            },
+            {
+              "url": "/projects/nytimesclone/demo-images/reading-room.svg",
+              "caption": "Afternoon light falls across a table and shelves in a public reading room.",
+              "copyright": "Demo illustration"
+            }
+          ]
+        },
+        {
+          "item_type": "Article",
+          "uri": "demo:story:reading-room-7",
+          "title": "A Weekend Course in Making a Book by Hand",
+          "byline": "By Demo Staff",
+          "created_date": "2025-03-17T09:00:00Z",
+          "url": "#",
+          "abstract": "Participants fold paper, sew a binding and leave with a notebook made to fit a coat pocket.",
+          "multimedia": []
+        },
+        {
+          "item_type": "Article",
+          "uri": "demo:story:reading-room-5",
+          "title": "Who Gets to Name a Public Room?",
+          "byline": "By Demo Staff",
+          "created_date": "2025-03-15T09:00:00Z",
+          "url": "#",
+          "abstract": "An advisory group wants library spaces to be named through a transparent nomination process.",
+          "multimedia": []
+        },
+        {
+          "item_type": "Article",
+          "uri": "demo:story:main-street-7",
+          "title": "The Clinic That Moved Two Doors Down",
+          "byline": "By Demo Staff",
+          "created_date": "2025-03-17T09:00:00Z",
+          "url": "#",
+          "abstract": "The new space puts the waiting room, consulting rooms and a sheltered entrance on the same level.",
+          "multimedia": []
+        }
+      ]
+    },
+    "realestate": {
+      "results": [
+        {
+          "item_type": "Article",
+          "uri": "demo:story:realestate",
+          "title": "A Former Post Office Gets Six Small Apartments",
+          "byline": "By Demo Staff",
+          "created_date": "2025-03-16T10:00:00Z",
+          "url": "#",
+          "abstract": "The building's wide sorting room becomes a shared workshop for residents.",
+          "multimedia": [
+            {
+              "url": "/projects/nytimesclone/demo-images/main-street.svg",
+              "caption": "A neighborhood bus stop stands outside a row of local shops.",
+              "copyright": "Demo illustration"
+            },
+            {
+              "url": "/projects/nytimesclone/demo-images/main-street.svg",
+              "caption": "A neighborhood bus stop stands outside a row of local shops.",
+              "copyright": "Demo illustration"
+            }
+          ]
+        },
+        {
+          "item_type": "Article",
+          "uri": "demo:story:main-street-3",
+          "title": "Counting Shoppers at Three Times of Day",
+          "byline": "By Demo Staff",
+          "created_date": "2025-03-13T09:00:00Z",
+          "url": "#",
+          "abstract": "Volunteers compared foot traffic on a market morning, a school afternoon and a rainy evening.",
+          "multimedia": []
+        },
+        {
+          "item_type": "Article",
+          "uri": "demo:story:main-street-4",
+          "title": "The Small Apartments Above the Old Bakery",
+          "byline": "By Demo Staff",
+          "created_date": "2025-03-14T09:00:00Z",
+          "url": "#",
+          "abstract": "A conversion plan keeps room for a ground-floor business and opens the stairwell to daylight.",
+          "multimedia": []
+        },
+        {
+          "item_type": "Article",
+          "uri": "demo:story:main-street-5",
+          "title": "Why the Longest Bus Ride Got Shorter",
+          "byline": "By Demo Staff",
+          "created_date": "2025-03-15T09:00:00Z",
+          "url": "#",
+          "abstract": "The operator timed every turn on the route before removing a loop through a delivery yard.",
+          "multimedia": []
+        },
+        {
+          "item_type": "Article",
+          "uri": "demo:story:workshop-0",
+          "title": "The Repair Bench at the End of the Hall",
+          "byline": "By Demo Staff",
+          "created_date": "2025-03-10T09:00:00Z",
+          "url": "#",
+          "abstract": "A volunteer fixes small appliances at an open workshop and shows their owners how to diagnose the fault.",
+          "multimedia": [
+            {
+              "url": "/projects/nytimesclone/demo-images/workshop.svg",
+              "caption": "Hand tools hang above a timber bench in a shared workshop.",
+              "copyright": "Demo illustration"
+            },
+            {
+              "url": "/projects/nytimesclone/demo-images/workshop.svg",
+              "caption": "Hand tools hang above a timber bench in a shared workshop.",
+              "copyright": "Demo illustration"
+            }
+          ]
+        },
+        {
+          "item_type": "Article",
+          "uri": "demo:story:workshop-5",
+          "title": "The Collectors Who Bring Their Own Screwdrivers",
+          "byline": "By Demo Staff",
+          "created_date": "2025-03-15T09:00:00Z",
+          "url": "#",
+          "abstract": "Restorers meet once a month to compare machines and trade hard-to-find screws and dials.",
+          "multimedia": []
+        },
+        {
+          "item_type": "Article",
+          "uri": "demo:story:workshop-6",
+          "title": "A Textile Class Starts With the Inside Seam",
+          "byline": "By Demo Staff",
+          "created_date": "2025-03-16T09:00:00Z",
+          "url": "#",
+          "abstract": "Students took apart worn garments to see how flat seams and linings were made.",
+          "multimedia": []
+        },
+        {
+          "item_type": "Article",
+          "uri": "demo:story:main-street-7",
+          "title": "The Clinic That Moved Two Doors Down",
+          "byline": "By Demo Staff",
+          "created_date": "2025-03-17T09:00:00Z",
+          "url": "#",
+          "abstract": "The new space puts the waiting room, consulting rooms and a sheltered entrance on the same level.",
+          "multimedia": []
+        }
+      ]
+    },
+    "science": {
+      "results": [
+        {
+          "item_type": "Article",
+          "uri": "demo:story:science",
+          "title": "The Seed Trial That Began With a Broken Greenhouse",
+          "byline": "By Demo Staff",
+          "created_date": "2025-03-17T10:00:00Z",
+          "url": "#",
+          "abstract": "Gardeners compare which plants germinate after uneven frost across six neighborhood plots.",
+          "multimedia": [
+            {
+              "url": "/projects/nytimesclone/demo-images/greenhouse.svg",
+              "caption": "Rows of seedlings grow under the glass of a community greenhouse.",
+              "copyright": "Demo illustration"
+            },
+            {
+              "url": "/projects/nytimesclone/demo-images/greenhouse.svg",
+              "caption": "Rows of seedlings grow under the glass of a community greenhouse.",
+              "copyright": "Demo illustration"
+            }
+          ]
+        },
+        {
+          "item_type": "Article",
+          "uri": "demo:story:greenhouse-4",
+          "title": "An Orchard Saves Room for Late Bloomers",
+          "byline": "By Demo Staff",
+          "created_date": "2025-03-14T09:00:00Z",
+          "url": "#",
+          "abstract": "Growers set aside a narrow row to compare trees that flower after the last frost.",
+          "multimedia": []
+        },
+        {
+          "item_type": "Article",
+          "uri": "demo:story:greenhouse-5",
+          "title": "After the Last Tomato, a Shared Supper",
+          "byline": "By Demo Staff",
+          "created_date": "2025-03-15T09:00:00Z",
+          "url": "#",
+          "abstract": "Cooks made a neighborhood meal from the last ripe vegetables and saved the seeds for next year.",
+          "multimedia": []
+        },
+        {
+          "item_type": "Article",
+          "uri": "demo:story:greenhouse-6",
+          "title": "What the Bees Found on the Roof",
+          "byline": "By Demo Staff",
+          "created_date": "2025-03-16T09:00:00Z",
+          "url": "#",
+          "abstract": "A survey of a rooftop garden found that two small patches supplied most of its recorded insect visits.",
+          "multimedia": []
+        },
+        {
+          "item_type": "Article",
+          "uri": "demo:story:harbor-1",
+          "title": "The Quarter-Hour Walk Around the New Pier",
+          "byline": "By Demo Staff",
+          "created_date": "2025-03-11T09:00:00Z",
+          "url": "#",
+          "abstract": "A short waterfront loop now reaches a public lookout without crossing the freight yard.",
+          "multimedia": [
+            {
+              "url": "/projects/nytimesclone/demo-images/harbor.svg",
+              "caption": "A ferry crosses a sheltered bay in the late afternoon.",
+              "copyright": "Demo illustration"
+            },
+            {
+              "url": "/projects/nytimesclone/demo-images/harbor.svg",
+              "caption": "A ferry crosses a sheltered bay in the late afternoon.",
+              "copyright": "Demo illustration"
+            }
+          ]
+        },
+        {
+          "item_type": "Article",
+          "uri": "demo:story:harbor-6",
+          "title": "The Breakwater’s Smallest Tenants",
+          "byline": "By Demo Staff",
+          "created_date": "2025-03-16T09:00:00Z",
+          "url": "#",
+          "abstract": "A field survey records which mussels and anemones appeared after new stones were set along the pier.",
+          "multimedia": []
+        },
+        {
+          "item_type": "Article",
+          "uri": "demo:story:harbor-7",
+          "title": "What the Last Ferry Carries",
+          "byline": "By Demo Staff",
+          "created_date": "2025-03-17T09:00:00Z",
+          "url": "#",
+          "abstract": "Night crews bring empty crates, library returns and a handful of passengers across the bay.",
+          "multimedia": []
+        },
+        {
+          "item_type": "Article",
+          "uri": "demo:story:greenhouse-7",
+          "title": "A School Kitchen Tries a Different Lunch Calendar",
+          "byline": "By Demo Staff",
+          "created_date": "2025-03-17T09:00:00Z",
+          "url": "#",
+          "abstract": "The staff matched its menu to the harvest schedule and trialed two new lentil recipes with students.",
+          "multimedia": []
+        }
+      ]
+    },
+    "sports": {
+      "results": [
+        {
+          "item_type": "Article",
+          "uri": "demo:story:sports",
+          "title": "A Relay Race Finds Room for Late Starters",
+          "byline": "By Demo Staff",
+          "created_date": "2025-03-18T10:00:00Z",
+          "url": "#",
+          "abstract": "A local club stages races at dusk so people who work weekends can take part.",
+          "multimedia": [
+            {
+              "url": "/projects/nytimesclone/demo-images/main-street.svg",
+              "caption": "A neighborhood bus stop stands outside a row of local shops.",
+              "copyright": "Demo illustration"
+            },
+            {
+              "url": "/projects/nytimesclone/demo-images/main-street.svg",
+              "caption": "A neighborhood bus stop stands outside a row of local shops.",
+              "copyright": "Demo illustration"
+            }
+          ]
+        },
+        {
+          "item_type": "Article",
+          "uri": "demo:story:main-street-5",
+          "title": "Why the Longest Bus Ride Got Shorter",
+          "byline": "By Demo Staff",
+          "created_date": "2025-03-15T09:00:00Z",
+          "url": "#",
+          "abstract": "The operator timed every turn on the route before removing a loop through a delivery yard.",
+          "multimedia": []
+        },
+        {
+          "item_type": "Article",
+          "uri": "demo:story:main-street-6",
+          "title": "A Street Team Draws Safer Routes to Practice",
+          "byline": "By Demo Staff",
+          "created_date": "2025-03-16T09:00:00Z",
+          "url": "#",
+          "abstract": "Parents and youth coaches marked the crossings they use on the way to the sports field.",
+          "multimedia": []
+        },
+        {
+          "item_type": "Article",
+          "uri": "demo:story:main-street-3",
+          "title": "Counting Shoppers at Three Times of Day",
+          "byline": "By Demo Staff",
+          "created_date": "2025-03-13T09:00:00Z",
+          "url": "#",
+          "abstract": "Volunteers compared foot traffic on a market morning, a school afternoon and a rainy evening.",
+          "multimedia": []
+        },
+        {
+          "item_type": "Article",
+          "uri": "demo:story:harbor-2",
+          "title": "How a Boat Crew Counts the Fog",
+          "byline": "By Demo Staff",
+          "created_date": "2025-03-12T09:00:00Z",
+          "url": "#",
+          "abstract": "Harbor workers compare handwritten visibility logs with readings from a sensor on the breakwater.",
+          "multimedia": [
+            {
+              "url": "/projects/nytimesclone/demo-images/harbor.svg",
+              "caption": "A ferry crosses a sheltered bay in the late afternoon.",
+              "copyright": "Demo illustration"
+            },
+            {
+              "url": "/projects/nytimesclone/demo-images/harbor.svg",
+              "caption": "A ferry crosses a sheltered bay in the late afternoon.",
+              "copyright": "Demo illustration"
+            }
+          ]
+        },
+        {
+          "item_type": "Article",
+          "uri": "demo:story:harbor-7",
+          "title": "What the Last Ferry Carries",
+          "byline": "By Demo Staff",
+          "created_date": "2025-03-17T09:00:00Z",
+          "url": "#",
+          "abstract": "Night crews bring empty crates, library returns and a handful of passengers across the bay.",
+          "multimedia": []
+        },
+        {
+          "item_type": "Article",
+          "uri": "demo:story:harbor-5",
+          "title": "The Race That Starts at the Last Buoy",
+          "byline": "By Demo Staff",
+          "created_date": "2025-03-15T09:00:00Z",
+          "url": "#",
+          "abstract": "A sailing club shortened its course to keep young crews within sight of the harbor entrance.",
+          "multimedia": []
+        },
+        {
+          "item_type": "Article",
+          "uri": "demo:story:main-street-7",
+          "title": "The Clinic That Moved Two Doors Down",
+          "byline": "By Demo Staff",
+          "created_date": "2025-03-17T09:00:00Z",
+          "url": "#",
+          "abstract": "The new space puts the waiting room, consulting rooms and a sheltered entrance on the same level.",
+          "multimedia": []
+        }
+      ]
+    },
+    "style": {
+      "results": [
+        {
+          "item_type": "Article",
+          "uri": "demo:story:style",
+          "title": "When the Mending Circle Meets at Lunch",
+          "byline": "By Demo Staff",
+          "created_date": "2025-03-19T10:00:00Z",
+          "url": "#",
+          "abstract": "Office workers spend their breaks practicing visible repairs on worn cuffs and elbows.",
+          "multimedia": [
+            {
+              "url": "/projects/nytimesclone/demo-images/workshop.svg",
+              "caption": "Hand tools hang above a timber bench in a shared workshop.",
+              "copyright": "Demo illustration"
+            },
+            {
+              "url": "/projects/nytimesclone/demo-images/workshop.svg",
+              "caption": "Hand tools hang above a timber bench in a shared workshop.",
+              "copyright": "Demo illustration"
+            }
+          ]
+        },
+        {
+          "item_type": "Article",
+          "uri": "demo:story:workshop-3",
+          "title": "One More Season for the Team’s Old Kit",
+          "byline": "By Demo Staff",
+          "created_date": "2025-03-13T09:00:00Z",
+          "url": "#",
+          "abstract": "Players brought their torn jackets and canvas bags to an evening of repairs before opening day.",
+          "multimedia": []
+        },
+        {
+          "item_type": "Article",
+          "uri": "demo:story:workshop-4",
+          "title": "A Shared Workshop Moves Into the Empty Storefront",
+          "byline": "By Demo Staff",
+          "created_date": "2025-03-14T09:00:00Z",
+          "url": "#",
+          "abstract": "The lease sets aside two afternoons for supervised classes and free tool loans.",
+          "multimedia": []
+        },
+        {
+          "item_type": "Article",
+          "uri": "demo:story:workshop-5",
+          "title": "The Collectors Who Bring Their Own Screwdrivers",
+          "byline": "By Demo Staff",
+          "created_date": "2025-03-15T09:00:00Z",
+          "url": "#",
+          "abstract": "Restorers meet once a month to compare machines and trade hard-to-find screws and dials.",
+          "multimedia": []
+        },
+        {
+          "item_type": "Article",
+          "uri": "demo:story:stage-0",
+          "title": "The Small Theater That Kept Its Rehearsal Room",
+          "byline": "By Demo Staff",
+          "created_date": "2025-03-10T09:00:00Z",
+          "url": "#",
+          "abstract": "A group of performers renewed a lease that gives visiting companies two nights a week on the stage.",
+          "multimedia": [
+            {
+              "url": "/projects/nytimesclone/demo-images/stage.svg",
+              "caption": "Two stools sit under a spotlight on the stage of a small theater.",
+              "copyright": "Demo illustration"
+            },
+            {
+              "url": "/projects/nytimesclone/demo-images/stage.svg",
+              "caption": "Two stools sit under a spotlight on the stage of a small theater.",
+              "copyright": "Demo illustration"
+            }
+          ]
+        },
+        {
+          "item_type": "Article",
+          "uri": "demo:story:stage-5",
+          "title": "A Score Rehearsed With the Doors Open",
+          "byline": "By Demo Staff",
+          "created_date": "2025-03-15T09:00:00Z",
+          "url": "#",
+          "abstract": "Neighbors heard the first run-through as musicians adjusted to the echo of a former tram depot.",
+          "multimedia": []
+        },
+        {
+          "item_type": "Article",
+          "uri": "demo:story:stage-6",
+          "title": "A Saturday Class in Stage Lighting",
+          "byline": "By Demo Staff",
+          "created_date": "2025-03-16T09:00:00Z",
+          "url": "#",
+          "abstract": "Students worked in pairs to light the same scene using one lamp and two borrowed reflectors.",
+          "multimedia": []
+        },
+        {
+          "item_type": "Article",
+          "uri": "demo:story:workshop-7",
+          "title": "What a Shop Can Do With Its Offcuts",
+          "byline": "By Demo Staff",
+          "created_date": "2025-03-17T09:00:00Z",
+          "url": "#",
+          "abstract": "A carpenter offered labeled bins of wood scraps to craft clubs before sending the rest for recycling.",
+          "multimedia": []
+        }
+      ]
+    },
+    "sundayreview": {
+      "results": [
+        {
+          "item_type": "Article",
+          "uri": "demo:story:sundayreview",
+          "title": "What We Leave on the Windowsill",
+          "byline": "By Demo Staff",
+          "created_date": "2025-03-20T10:00:00Z",
+          "url": "#",
+          "abstract": "An essay follows the small objects families carry from one rented home to another.",
+          "multimedia": [
+            {
+              "url": "/projects/nytimesclone/demo-images/reading-room.svg",
+              "caption": "Afternoon light falls across a table and shelves in a public reading room.",
+              "copyright": "Demo illustration"
+            },
+            {
+              "url": "/projects/nytimesclone/demo-images/reading-room.svg",
+              "caption": "Afternoon light falls across a table and shelves in a public reading room.",
+              "copyright": "Demo illustration"
+            }
+          ]
+        },
+        {
+          "item_type": "Article",
+          "uri": "demo:story:reading-room-4",
+          "title": "The Library Shelf Reserved for Unfinished Projects",
+          "byline": "By Demo Staff",
+          "created_date": "2025-03-14T09:00:00Z",
+          "url": "#",
+          "abstract": "Readers can exchange abandoned knitting patterns, half-filled sketchbooks and other work for someone else to finish.",
+          "multimedia": []
+        },
+        {
+          "item_type": "Article",
+          "uri": "demo:story:reading-room-5",
+          "title": "Who Gets to Name a Public Room?",
+          "byline": "By Demo Staff",
+          "created_date": "2025-03-15T09:00:00Z",
+          "url": "#",
+          "abstract": "An advisory group wants library spaces to be named through a transparent nomination process.",
+          "multimedia": []
+        },
+        {
+          "item_type": "Article",
+          "uri": "demo:story:reading-room-6",
+          "title": "The Essay Club Meets Without a Syllabus",
+          "byline": "By Demo Staff",
+          "created_date": "2025-03-16T09:00:00Z",
+          "url": "#",
+          "abstract": "Members spend each session reading a single piece aloud before they discuss what to bring next time.",
+          "multimedia": []
+        },
+        {
+          "item_type": "Article",
+          "uri": "demo:story:main-street-1",
+          "title": "A Corner Shop Opens Its Side Door to Neighbors",
+          "byline": "By Demo Staff",
+          "created_date": "2025-03-11T09:00:00Z",
+          "url": "#",
+          "abstract": "The owner cleared a small room for after-school clubs and a weekly paperwork clinic.",
+          "multimedia": [
+            {
+              "url": "/projects/nytimesclone/demo-images/main-street.svg",
+              "caption": "A neighborhood bus stop stands outside a row of local shops.",
+              "copyright": "Demo illustration"
+            },
+            {
+              "url": "/projects/nytimesclone/demo-images/main-street.svg",
+              "caption": "A neighborhood bus stop stands outside a row of local shops.",
+              "copyright": "Demo illustration"
+            }
+          ]
+        },
+        {
+          "item_type": "Article",
+          "uri": "demo:story:main-street-6",
+          "title": "A Street Team Draws Safer Routes to Practice",
+          "byline": "By Demo Staff",
+          "created_date": "2025-03-16T09:00:00Z",
+          "url": "#",
+          "abstract": "Parents and youth coaches marked the crossings they use on the way to the sports field.",
+          "multimedia": []
+        },
+        {
+          "item_type": "Article",
+          "uri": "demo:story:main-street-7",
+          "title": "The Clinic That Moved Two Doors Down",
+          "byline": "By Demo Staff",
+          "created_date": "2025-03-17T09:00:00Z",
+          "url": "#",
+          "abstract": "The new space puts the waiting room, consulting rooms and a sheltered entrance on the same level.",
+          "multimedia": []
+        },
+        {
+          "item_type": "Article",
+          "uri": "demo:story:reading-room-7",
+          "title": "A Weekend Course in Making a Book by Hand",
+          "byline": "By Demo Staff",
+          "created_date": "2025-03-17T09:00:00Z",
+          "url": "#",
+          "abstract": "Participants fold paper, sew a binding and leave with a notebook made to fit a coat pocket.",
+          "multimedia": []
+        }
+      ]
+    },
+    "t-magazine": {
+      "results": [
+        {
+          "item_type": "Article",
+          "uri": "demo:story:t-magazine",
+          "title": "A Studio Built Around the Afternoon Shadow",
+          "byline": "By Demo Staff",
+          "created_date": "2025-03-21T10:00:00Z",
+          "url": "#",
+          "abstract": "A ceramicist arranges shelves by the bands of shade that cross her workshop.",
+          "multimedia": [
+            {
+              "url": "/projects/nytimesclone/demo-images/workshop.svg",
+              "caption": "Hand tools hang above a timber bench in a shared workshop.",
+              "copyright": "Demo illustration"
+            },
+            {
+              "url": "/projects/nytimesclone/demo-images/workshop.svg",
+              "caption": "Hand tools hang above a timber bench in a shared workshop.",
+              "copyright": "Demo illustration"
+            }
+          ]
+        },
+        {
+          "item_type": "Article",
+          "uri": "demo:story:workshop-5",
+          "title": "The Collectors Who Bring Their Own Screwdrivers",
+          "byline": "By Demo Staff",
+          "created_date": "2025-03-15T09:00:00Z",
+          "url": "#",
+          "abstract": "Restorers meet once a month to compare machines and trade hard-to-find screws and dials.",
+          "multimedia": []
+        },
+        {
+          "item_type": "Article",
+          "uri": "demo:story:workshop-6",
+          "title": "A Textile Class Starts With the Inside Seam",
+          "byline": "By Demo Staff",
+          "created_date": "2025-03-16T09:00:00Z",
+          "url": "#",
+          "abstract": "Students took apart worn garments to see how flat seams and linings were made.",
+          "multimedia": []
+        },
+        {
+          "item_type": "Article",
+          "uri": "demo:story:workshop-3",
+          "title": "One More Season for the Team’s Old Kit",
+          "byline": "By Demo Staff",
+          "created_date": "2025-03-13T09:00:00Z",
+          "url": "#",
+          "abstract": "Players brought their torn jackets and canvas bags to an evening of repairs before opening day.",
+          "multimedia": []
+        },
+        {
+          "item_type": "Article",
+          "uri": "demo:story:stage-2",
+          "title": "A Film Night for the People Who Work Late",
+          "byline": "By Demo Staff",
+          "created_date": "2025-03-12T09:00:00Z",
+          "url": "#",
+          "abstract": "A student group has added a second screening to its program of short comedies.",
+          "multimedia": [
+            {
+              "url": "/projects/nytimesclone/demo-images/stage.svg",
+              "caption": "Two stools sit under a spotlight on the stage of a small theater.",
+              "copyright": "Demo illustration"
+            },
+            {
+              "url": "/projects/nytimesclone/demo-images/stage.svg",
+              "caption": "Two stools sit under a spotlight on the stage of a small theater.",
+              "copyright": "Demo illustration"
+            }
+          ]
+        },
+        {
+          "item_type": "Article",
+          "uri": "demo:story:stage-7",
+          "title": "What Became of the Old Cinema Posters?",
+          "byline": "By Demo Staff",
+          "created_date": "2025-03-17T09:00:00Z",
+          "url": "#",
+          "abstract": "An archivist sorted screen-printed posters from a neighborhood cinema by the ink and paper used to make them.",
+          "multimedia": []
+        },
+        {
+          "item_type": "Article",
+          "uri": "demo:story:stage-5",
+          "title": "A Score Rehearsed With the Doors Open",
+          "byline": "By Demo Staff",
+          "created_date": "2025-03-15T09:00:00Z",
+          "url": "#",
+          "abstract": "Neighbors heard the first run-through as musicians adjusted to the echo of a former tram depot.",
+          "multimedia": []
+        },
+        {
+          "item_type": "Article",
+          "uri": "demo:story:workshop-7",
+          "title": "What a Shop Can Do With Its Offcuts",
+          "byline": "By Demo Staff",
+          "created_date": "2025-03-17T09:00:00Z",
+          "url": "#",
+          "abstract": "A carpenter offered labeled bins of wood scraps to craft clubs before sending the rest for recycling.",
+          "multimedia": []
+        }
+      ]
+    },
+    "technology": {
+      "results": [
+        {
+          "item_type": "Article",
+          "uri": "demo:story:technology",
+          "title": "A Park Map That Works After the Signal Drops",
+          "byline": "By Demo Staff",
+          "created_date": "2025-03-22T10:00:00Z",
+          "url": "#",
+          "abstract": "A volunteer team makes trail directions available on phones even beyond cell coverage.",
+          "multimedia": [
+            {
+              "url": "/projects/nytimesclone/demo-images/workshop.svg",
+              "caption": "Hand tools hang above a timber bench in a shared workshop.",
+              "copyright": "Demo illustration"
+            },
+            {
+              "url": "/projects/nytimesclone/demo-images/workshop.svg",
+              "caption": "Hand tools hang above a timber bench in a shared workshop.",
+              "copyright": "Demo illustration"
+            }
+          ]
+        },
+        {
+          "item_type": "Article",
+          "uri": "demo:story:workshop-3",
+          "title": "One More Season for the Team’s Old Kit",
+          "byline": "By Demo Staff",
+          "created_date": "2025-03-13T09:00:00Z",
+          "url": "#",
+          "abstract": "Players brought their torn jackets and canvas bags to an evening of repairs before opening day.",
+          "multimedia": []
+        },
+        {
+          "item_type": "Article",
+          "uri": "demo:story:workshop-4",
+          "title": "A Shared Workshop Moves Into the Empty Storefront",
+          "byline": "By Demo Staff",
+          "created_date": "2025-03-14T09:00:00Z",
+          "url": "#",
+          "abstract": "The lease sets aside two afternoons for supervised classes and free tool loans.",
+          "multimedia": []
+        },
+        {
+          "item_type": "Article",
+          "uri": "demo:story:workshop-5",
+          "title": "The Collectors Who Bring Their Own Screwdrivers",
+          "byline": "By Demo Staff",
+          "created_date": "2025-03-15T09:00:00Z",
+          "url": "#",
+          "abstract": "Restorers meet once a month to compare machines and trade hard-to-find screws and dials.",
+          "multimedia": []
+        },
+        {
+          "item_type": "Article",
+          "uri": "demo:story:main-street-0",
+          "title": "A Bus Stop Returns to the Shopping Street",
+          "byline": "By Demo Staff",
+          "created_date": "2025-03-10T09:00:00Z",
+          "url": "#",
+          "abstract": "The operator shifted the stop back one block after residents flagged a crossing with a short signal.",
+          "multimedia": [
+            {
+              "url": "/projects/nytimesclone/demo-images/main-street.svg",
+              "caption": "A neighborhood bus stop stands outside a row of local shops.",
+              "copyright": "Demo illustration"
+            },
+            {
+              "url": "/projects/nytimesclone/demo-images/main-street.svg",
+              "caption": "A neighborhood bus stop stands outside a row of local shops.",
+              "copyright": "Demo illustration"
+            }
+          ]
+        },
+        {
+          "item_type": "Article",
+          "uri": "demo:story:main-street-5",
+          "title": "Why the Longest Bus Ride Got Shorter",
+          "byline": "By Demo Staff",
+          "created_date": "2025-03-15T09:00:00Z",
+          "url": "#",
+          "abstract": "The operator timed every turn on the route before removing a loop through a delivery yard.",
+          "multimedia": []
+        },
+        {
+          "item_type": "Article",
+          "uri": "demo:story:main-street-6",
+          "title": "A Street Team Draws Safer Routes to Practice",
+          "byline": "By Demo Staff",
+          "created_date": "2025-03-16T09:00:00Z",
+          "url": "#",
+          "abstract": "Parents and youth coaches marked the crossings they use on the way to the sports field.",
+          "multimedia": []
+        },
+        {
+          "item_type": "Article",
+          "uri": "demo:story:workshop-7",
+          "title": "What a Shop Can Do With Its Offcuts",
+          "byline": "By Demo Staff",
+          "created_date": "2025-03-17T09:00:00Z",
+          "url": "#",
+          "abstract": "A carpenter offered labeled bins of wood scraps to craft clubs before sending the rest for recycling.",
+          "multimedia": []
+        }
+      ]
+    },
+    "theater": {
+      "results": [
+        {
+          "item_type": "Article",
+          "uri": "demo:story:theater",
+          "title": "A Play Written for a Very Narrow Stage",
+          "byline": "By Demo Staff",
+          "created_date": "2025-03-23T10:00:00Z",
+          "url": "#",
+          "abstract": "A small troupe replaces painted scenery with folding stools and cues from the wings.",
+          "multimedia": [
+            {
+              "url": "/projects/nytimesclone/demo-images/stage.svg",
+              "caption": "Two stools sit under a spotlight on the stage of a small theater.",
+              "copyright": "Demo illustration"
+            },
+            {
+              "url": "/projects/nytimesclone/demo-images/stage.svg",
+              "caption": "Two stools sit under a spotlight on the stage of a small theater.",
+              "copyright": "Demo illustration"
+            }
+          ]
+        },
+        {
+          "item_type": "Article",
+          "uri": "demo:story:stage-4",
+          "title": "Two Stools and a Spotlight",
+          "byline": "By Demo Staff",
+          "created_date": "2025-03-14T09:00:00Z",
+          "url": "#",
+          "abstract": "A company pared down its set for a tour of libraries and community halls.",
+          "multimedia": []
+        },
+        {
+          "item_type": "Article",
+          "uri": "demo:story:stage-5",
+          "title": "A Score Rehearsed With the Doors Open",
+          "byline": "By Demo Staff",
+          "created_date": "2025-03-15T09:00:00Z",
+          "url": "#",
+          "abstract": "Neighbors heard the first run-through as musicians adjusted to the echo of a former tram depot.",
+          "multimedia": []
+        },
+        {
+          "item_type": "Article",
+          "uri": "demo:story:stage-6",
+          "title": "A Saturday Class in Stage Lighting",
+          "byline": "By Demo Staff",
+          "created_date": "2025-03-16T09:00:00Z",
+          "url": "#",
+          "abstract": "Students worked in pairs to light the same scene using one lamp and two borrowed reflectors.",
+          "multimedia": []
+        },
+        {
+          "item_type": "Article",
+          "uri": "demo:story:workshop-1",
+          "title": "The Tool Shop Keeps Its Old Price Tags",
+          "byline": "By Demo Staff",
+          "created_date": "2025-03-11T09:00:00Z",
+          "url": "#",
+          "abstract": "An owner cataloged handwritten tags before taking down shelves built by the previous generation.",
+          "multimedia": [
+            {
+              "url": "/projects/nytimesclone/demo-images/workshop.svg",
+              "caption": "Hand tools hang above a timber bench in a shared workshop.",
+              "copyright": "Demo illustration"
+            },
+            {
+              "url": "/projects/nytimesclone/demo-images/workshop.svg",
+              "caption": "Hand tools hang above a timber bench in a shared workshop.",
+              "copyright": "Demo illustration"
+            }
+          ]
+        },
+        {
+          "item_type": "Article",
+          "uri": "demo:story:workshop-6",
+          "title": "A Textile Class Starts With the Inside Seam",
+          "byline": "By Demo Staff",
+          "created_date": "2025-03-16T09:00:00Z",
+          "url": "#",
+          "abstract": "Students took apart worn garments to see how flat seams and linings were made.",
+          "multimedia": []
+        },
+        {
+          "item_type": "Article",
+          "uri": "demo:story:workshop-7",
+          "title": "What a Shop Can Do With Its Offcuts",
+          "byline": "By Demo Staff",
+          "created_date": "2025-03-17T09:00:00Z",
+          "url": "#",
+          "abstract": "A carpenter offered labeled bins of wood scraps to craft clubs before sending the rest for recycling.",
+          "multimedia": []
+        },
+        {
+          "item_type": "Article",
+          "uri": "demo:story:stage-7",
+          "title": "What Became of the Old Cinema Posters?",
+          "byline": "By Demo Staff",
+          "created_date": "2025-03-17T09:00:00Z",
+          "url": "#",
+          "abstract": "An archivist sorted screen-printed posters from a neighborhood cinema by the ink and paper used to make them.",
+          "multimedia": []
+        }
+      ]
+    },
+    "travel": {
+      "results": [
+        {
+          "item_type": "Article",
+          "uri": "demo:story:travel",
+          "title": "A Weekend on the Slow River Route",
+          "byline": "By Demo Staff",
+          "created_date": "2025-03-24T10:00:00Z",
+          "url": "#",
+          "abstract": "Three ferry stops connect a timber museum, a riverside hostel and a weekly market.",
+          "multimedia": [
+            {
+              "url": "/projects/nytimesclone/demo-images/harbor.svg",
+              "caption": "A ferry crosses a sheltered bay in the late afternoon.",
+              "copyright": "Demo illustration"
+            },
+            {
+              "url": "/projects/nytimesclone/demo-images/harbor.svg",
+              "caption": "A ferry crosses a sheltered bay in the late afternoon.",
+              "copyright": "Demo illustration"
+            }
+          ]
+        },
+        {
+          "item_type": "Article",
+          "uri": "demo:story:harbor-5",
+          "title": "The Race That Starts at the Last Buoy",
+          "byline": "By Demo Staff",
+          "created_date": "2025-03-15T09:00:00Z",
+          "url": "#",
+          "abstract": "A sailing club shortened its course to keep young crews within sight of the harbor entrance.",
+          "multimedia": []
+        },
+        {
+          "item_type": "Article",
+          "uri": "demo:story:harbor-6",
+          "title": "The Breakwater’s Smallest Tenants",
+          "byline": "By Demo Staff",
+          "created_date": "2025-03-16T09:00:00Z",
+          "url": "#",
+          "abstract": "A field survey records which mussels and anemones appeared after new stones were set along the pier.",
+          "multimedia": []
+        },
+        {
+          "item_type": "Article",
+          "uri": "demo:story:harbor-3",
+          "title": "The Floating Repair Shed Comes Ashore",
+          "byline": "By Demo Staff",
+          "created_date": "2025-03-13T09:00:00Z",
+          "url": "#",
+          "abstract": "An old work barge will serve as a place for students to learn how to patch wooden hulls.",
+          "multimedia": []
+        },
+        {
+          "item_type": "Article",
+          "uri": "demo:story:main-street-2",
+          "title": "A Budget Hearing Moves onto the Bus Route",
+          "byline": "By Demo Staff",
+          "created_date": "2025-03-12T09:00:00Z",
+          "url": "#",
+          "abstract": "Officials booked a storefront near two stops for a session on sidewalk repairs.",
+          "multimedia": [
+            {
+              "url": "/projects/nytimesclone/demo-images/main-street.svg",
+              "caption": "A neighborhood bus stop stands outside a row of local shops.",
+              "copyright": "Demo illustration"
+            },
+            {
+              "url": "/projects/nytimesclone/demo-images/main-street.svg",
+              "caption": "A neighborhood bus stop stands outside a row of local shops.",
+              "copyright": "Demo illustration"
+            }
+          ]
+        },
+        {
+          "item_type": "Article",
+          "uri": "demo:story:main-street-7",
+          "title": "The Clinic That Moved Two Doors Down",
+          "byline": "By Demo Staff",
+          "created_date": "2025-03-17T09:00:00Z",
+          "url": "#",
+          "abstract": "The new space puts the waiting room, consulting rooms and a sheltered entrance on the same level.",
+          "multimedia": []
+        },
+        {
+          "item_type": "Article",
+          "uri": "demo:story:main-street-5",
+          "title": "Why the Longest Bus Ride Got Shorter",
+          "byline": "By Demo Staff",
+          "created_date": "2025-03-15T09:00:00Z",
+          "url": "#",
+          "abstract": "The operator timed every turn on the route before removing a loop through a delivery yard.",
+          "multimedia": []
+        },
+        {
+          "item_type": "Article",
+          "uri": "demo:story:harbor-7",
+          "title": "What the Last Ferry Carries",
+          "byline": "By Demo Staff",
+          "created_date": "2025-03-17T09:00:00Z",
+          "url": "#",
+          "abstract": "Night crews bring empty crates, library returns and a handful of passengers across the bay.",
+          "multimedia": []
+        }
+      ]
+    },
+    "upshot": {
+      "results": [
+        {
+          "item_type": "Article",
+          "uri": "demo:story:upshot",
+          "title": "What a Month of Bus Counts Can Tell Us",
+          "byline": "By Demo Staff",
+          "created_date": "2025-03-25T10:00:00Z",
+          "url": "#",
+          "abstract": "A club's tally shows how ridership changed on market days and during road repairs.",
+          "multimedia": [
+            {
+              "url": "/projects/nytimesclone/demo-images/main-street.svg",
+              "caption": "A neighborhood bus stop stands outside a row of local shops.",
+              "copyright": "Demo illustration"
+            },
+            {
+              "url": "/projects/nytimesclone/demo-images/main-street.svg",
+              "caption": "A neighborhood bus stop stands outside a row of local shops.",
+              "copyright": "Demo illustration"
+            }
+          ]
+        },
+        {
+          "item_type": "Article",
+          "uri": "demo:story:main-street-3",
+          "title": "Counting Shoppers at Three Times of Day",
+          "byline": "By Demo Staff",
+          "created_date": "2025-03-13T09:00:00Z",
+          "url": "#",
+          "abstract": "Volunteers compared foot traffic on a market morning, a school afternoon and a rainy evening.",
+          "multimedia": []
+        },
+        {
+          "item_type": "Article",
+          "uri": "demo:story:main-street-4",
+          "title": "The Small Apartments Above the Old Bakery",
+          "byline": "By Demo Staff",
+          "created_date": "2025-03-14T09:00:00Z",
+          "url": "#",
+          "abstract": "A conversion plan keeps room for a ground-floor business and opens the stairwell to daylight.",
+          "multimedia": []
+        },
+        {
+          "item_type": "Article",
+          "uri": "demo:story:main-street-5",
+          "title": "Why the Longest Bus Ride Got Shorter",
+          "byline": "By Demo Staff",
+          "created_date": "2025-03-15T09:00:00Z",
+          "url": "#",
+          "abstract": "The operator timed every turn on the route before removing a loop through a delivery yard.",
+          "multimedia": []
+        },
+        {
+          "item_type": "Article",
+          "uri": "demo:story:harbor-0",
+          "title": "A New Crossing for the Early Ferry",
+          "byline": "By Demo Staff",
+          "created_date": "2025-03-10T09:00:00Z",
+          "url": "#",
+          "abstract": "A dawn sailing gives market vendors enough time to set up before the first customers arrive.",
+          "multimedia": [
+            {
+              "url": "/projects/nytimesclone/demo-images/harbor.svg",
+              "caption": "A ferry crosses a sheltered bay in the late afternoon.",
+              "copyright": "Demo illustration"
+            },
+            {
+              "url": "/projects/nytimesclone/demo-images/harbor.svg",
+              "caption": "A ferry crosses a sheltered bay in the late afternoon.",
+              "copyright": "Demo illustration"
+            }
+          ]
+        },
+        {
+          "item_type": "Article",
+          "uri": "demo:story:harbor-5",
+          "title": "The Race That Starts at the Last Buoy",
+          "byline": "By Demo Staff",
+          "created_date": "2025-03-15T09:00:00Z",
+          "url": "#",
+          "abstract": "A sailing club shortened its course to keep young crews within sight of the harbor entrance.",
+          "multimedia": []
+        },
+        {
+          "item_type": "Article",
+          "uri": "demo:story:harbor-6",
+          "title": "The Breakwater’s Smallest Tenants",
+          "byline": "By Demo Staff",
+          "created_date": "2025-03-16T09:00:00Z",
+          "url": "#",
+          "abstract": "A field survey records which mussels and anemones appeared after new stones were set along the pier.",
+          "multimedia": []
+        },
+        {
+          "item_type": "Article",
+          "uri": "demo:story:main-street-7",
+          "title": "The Clinic That Moved Two Doors Down",
+          "byline": "By Demo Staff",
+          "created_date": "2025-03-17T09:00:00Z",
+          "url": "#",
+          "abstract": "The new space puts the waiting room, consulting rooms and a sheltered entrance on the same level.",
+          "multimedia": []
+        }
+      ]
+    },
+    "us": {
+      "results": [
+        {
+          "item_type": "Article",
+          "uri": "demo:story:us",
+          "title": "A Mountain Town Turns an Empty School Into a Workshop",
+          "byline": "By Demo Staff",
+          "created_date": "2025-03-26T10:00:00Z",
+          "url": "#",
+          "abstract": "Residents voted to reopen the building for classes in carpentry, bookbinding and ceramics.",
+          "multimedia": [
+            {
+              "url": "/projects/nytimesclone/demo-images/main-street.svg",
+              "caption": "A neighborhood bus stop stands outside a row of local shops.",
+              "copyright": "Demo illustration"
+            },
+            {
+              "url": "/projects/nytimesclone/demo-images/main-street.svg",
+              "caption": "A neighborhood bus stop stands outside a row of local shops.",
+              "copyright": "Demo illustration"
+            }
+          ]
+        },
+        {
+          "item_type": "Article",
+          "uri": "demo:story:main-street-4",
+          "title": "The Small Apartments Above the Old Bakery",
+          "byline": "By Demo Staff",
+          "created_date": "2025-03-14T09:00:00Z",
+          "url": "#",
+          "abstract": "A conversion plan keeps room for a ground-floor business and opens the stairwell to daylight.",
+          "multimedia": []
+        },
+        {
+          "item_type": "Article",
+          "uri": "demo:story:main-street-5",
+          "title": "Why the Longest Bus Ride Got Shorter",
+          "byline": "By Demo Staff",
+          "created_date": "2025-03-15T09:00:00Z",
+          "url": "#",
+          "abstract": "The operator timed every turn on the route before removing a loop through a delivery yard.",
+          "multimedia": []
+        },
+        {
+          "item_type": "Article",
+          "uri": "demo:story:main-street-6",
+          "title": "A Street Team Draws Safer Routes to Practice",
+          "byline": "By Demo Staff",
+          "created_date": "2025-03-16T09:00:00Z",
+          "url": "#",
+          "abstract": "Parents and youth coaches marked the crossings they use on the way to the sports field.",
+          "multimedia": []
+        },
+        {
+          "item_type": "Article",
+          "uri": "demo:story:workshop-1",
+          "title": "The Tool Shop Keeps Its Old Price Tags",
+          "byline": "By Demo Staff",
+          "created_date": "2025-03-11T09:00:00Z",
+          "url": "#",
+          "abstract": "An owner cataloged handwritten tags before taking down shelves built by the previous generation.",
+          "multimedia": [
+            {
+              "url": "/projects/nytimesclone/demo-images/workshop.svg",
+              "caption": "Hand tools hang above a timber bench in a shared workshop.",
+              "copyright": "Demo illustration"
+            },
+            {
+              "url": "/projects/nytimesclone/demo-images/workshop.svg",
+              "caption": "Hand tools hang above a timber bench in a shared workshop.",
+              "copyright": "Demo illustration"
+            }
+          ]
+        },
+        {
+          "item_type": "Article",
+          "uri": "demo:story:workshop-6",
+          "title": "A Textile Class Starts With the Inside Seam",
+          "byline": "By Demo Staff",
+          "created_date": "2025-03-16T09:00:00Z",
+          "url": "#",
+          "abstract": "Students took apart worn garments to see how flat seams and linings were made.",
+          "multimedia": []
+        },
+        {
+          "item_type": "Article",
+          "uri": "demo:story:workshop-7",
+          "title": "What a Shop Can Do With Its Offcuts",
+          "byline": "By Demo Staff",
+          "created_date": "2025-03-17T09:00:00Z",
+          "url": "#",
+          "abstract": "A carpenter offered labeled bins of wood scraps to craft clubs before sending the rest for recycling.",
+          "multimedia": []
+        },
+        {
+          "item_type": "Article",
+          "uri": "demo:story:main-street-7",
+          "title": "The Clinic That Moved Two Doors Down",
+          "byline": "By Demo Staff",
+          "created_date": "2025-03-17T09:00:00Z",
+          "url": "#",
+          "abstract": "The new space puts the waiting room, consulting rooms and a sheltered entrance on the same level.",
+          "multimedia": []
+        }
+      ]
+    },
+    "world": {
+      "results": [
+        {
+          "item_type": "Article",
+          "uri": "demo:story:world",
+          "title": "Island Libraries Share a Floating Collection",
+          "byline": "By Demo Staff",
+          "created_date": "2025-03-27T10:00:00Z",
+          "url": "#",
+          "abstract": "A weekly ferry carries book crates between three villages around a sheltered bay.",
+          "multimedia": [
+            {
+              "url": "/projects/nytimesclone/demo-images/harbor.svg",
+              "caption": "A ferry crosses a sheltered bay in the late afternoon.",
+              "copyright": "Demo illustration"
+            },
+            {
+              "url": "/projects/nytimesclone/demo-images/harbor.svg",
+              "caption": "A ferry crosses a sheltered bay in the late afternoon.",
+              "copyright": "Demo illustration"
+            }
+          ]
+        },
+        {
+          "item_type": "Article",
+          "uri": "demo:story:harbor-5",
+          "title": "The Race That Starts at the Last Buoy",
+          "byline": "By Demo Staff",
+          "created_date": "2025-03-15T09:00:00Z",
+          "url": "#",
+          "abstract": "A sailing club shortened its course to keep young crews within sight of the harbor entrance.",
+          "multimedia": []
+        },
+        {
+          "item_type": "Article",
+          "uri": "demo:story:harbor-6",
+          "title": "The Breakwater’s Smallest Tenants",
+          "byline": "By Demo Staff",
+          "created_date": "2025-03-16T09:00:00Z",
+          "url": "#",
+          "abstract": "A field survey records which mussels and anemones appeared after new stones were set along the pier.",
+          "multimedia": []
+        },
+        {
+          "item_type": "Article",
+          "uri": "demo:story:harbor-3",
+          "title": "The Floating Repair Shed Comes Ashore",
+          "byline": "By Demo Staff",
+          "created_date": "2025-03-13T09:00:00Z",
+          "url": "#",
+          "abstract": "An old work barge will serve as a place for students to learn how to patch wooden hulls.",
+          "multimedia": []
+        },
+        {
+          "item_type": "Article",
+          "uri": "demo:story:reading-room-2",
+          "title": "The Small Press That Prints in Batches of Fifty",
+          "byline": "By Demo Staff",
+          "created_date": "2025-03-12T09:00:00Z",
+          "url": "#",
+          "abstract": "A publisher is testing shorter runs to keep more local writers in print.",
+          "multimedia": [
+            {
+              "url": "/projects/nytimesclone/demo-images/reading-room.svg",
+              "caption": "Afternoon light falls across a table and shelves in a public reading room.",
+              "copyright": "Demo illustration"
+            },
+            {
+              "url": "/projects/nytimesclone/demo-images/reading-room.svg",
+              "caption": "Afternoon light falls across a table and shelves in a public reading room.",
+              "copyright": "Demo illustration"
+            }
+          ]
+        },
+        {
+          "item_type": "Article",
+          "uri": "demo:story:reading-room-7",
+          "title": "A Weekend Course in Making a Book by Hand",
+          "byline": "By Demo Staff",
+          "created_date": "2025-03-17T09:00:00Z",
+          "url": "#",
+          "abstract": "Participants fold paper, sew a binding and leave with a notebook made to fit a coat pocket.",
+          "multimedia": []
+        },
+        {
+          "item_type": "Article",
+          "uri": "demo:story:reading-room-5",
+          "title": "Who Gets to Name a Public Room?",
+          "byline": "By Demo Staff",
+          "created_date": "2025-03-15T09:00:00Z",
+          "url": "#",
+          "abstract": "An advisory group wants library spaces to be named through a transparent nomination process.",
+          "multimedia": []
+        },
+        {
+          "item_type": "Article",
+          "uri": "demo:story:harbor-7",
+          "title": "What the Last Ferry Carries",
+          "byline": "By Demo Staff",
+          "created_date": "2025-03-17T09:00:00Z",
+          "url": "#",
+          "abstract": "Night crews bring empty crates, library returns and a handful of passengers across the bay.",
+          "multimedia": []
+        }
+      ]
+    }
+  },
+  "search": {
+    "response": {
+      "docs": [
+        {
+          "document_type": "article",
+          "_id": "demo:story:home",
+          "headline": {
+            "main": "A Seed Library Opens at the Old Ferry Terminal"
+          },
+          "byline": {
+            "original": "By Demo Staff"
+          },
+          "pub_date": "2025-03-01T10:00:00Z",
+          "web_url": "#",
+          "abstract": "Volunteers turned a retired ticket booth into a place to swap seeds.",
+          "multimedia": [
+            {
+              "url": "/projects/nytimesclone/demo-images/greenhouse.svg",
+              "caption": "Rows of seedlings grow under the glass of a community greenhouse.",
+              "copyright": "Demo illustration"
+            },
+            {
+              "url": "/projects/nytimesclone/demo-images/greenhouse.svg",
+              "caption": "Rows of seedlings grow under the glass of a community greenhouse.",
+              "copyright": "Demo illustration"
+            }
+          ]
+        },
+        {
+          "document_type": "article",
+          "_id": "demo:story:greenhouse-3",
+          "headline": {
+            "main": "A Garden Bench Designed for a Longer Rest"
+          },
+          "byline": {
+            "original": "By Demo Staff"
+          },
+          "pub_date": "2025-03-13T09:00:00Z",
+          "web_url": "#",
+          "abstract": "Older volunteers tested sample seats at three heights and asked for backrests near the busiest paths.",
+          "multimedia": []
+        },
+        {
+          "document_type": "article",
+          "_id": "demo:story:greenhouse-4",
+          "headline": {
+            "main": "An Orchard Saves Room for Late Bloomers"
+          },
+          "byline": {
+            "original": "By Demo Staff"
+          },
+          "pub_date": "2025-03-14T09:00:00Z",
+          "web_url": "#",
+          "abstract": "Growers set aside a narrow row to compare trees that flower after the last frost.",
+          "multimedia": []
+        },
+        {
+          "document_type": "article",
+          "_id": "demo:story:greenhouse-5",
+          "headline": {
+            "main": "After the Last Tomato, a Shared Supper"
+          },
+          "byline": {
+            "original": "By Demo Staff"
+          },
+          "pub_date": "2025-03-15T09:00:00Z",
+          "web_url": "#",
+          "abstract": "Cooks made a neighborhood meal from the last ripe vegetables and saved the seeds for next year.",
+          "multimedia": []
+        },
+        {
+          "document_type": "article",
+          "_id": "demo:story:harbor-0",
+          "headline": {
+            "main": "A New Crossing for the Early Ferry"
+          },
+          "byline": {
+            "original": "By Demo Staff"
+          },
+          "pub_date": "2025-03-10T09:00:00Z",
+          "web_url": "#",
+          "abstract": "A dawn sailing gives market vendors enough time to set up before the first customers arrive.",
+          "multimedia": [
+            {
+              "url": "/projects/nytimesclone/demo-images/harbor.svg",
+              "caption": "A ferry crosses a sheltered bay in the late afternoon.",
+              "copyright": "Demo illustration"
+            },
+            {
+              "url": "/projects/nytimesclone/demo-images/harbor.svg",
+              "caption": "A ferry crosses a sheltered bay in the late afternoon.",
+              "copyright": "Demo illustration"
+            }
+          ]
+        },
+        {
+          "document_type": "article",
+          "_id": "demo:story:harbor-5",
+          "headline": {
+            "main": "The Race That Starts at the Last Buoy"
+          },
+          "byline": {
+            "original": "By Demo Staff"
+          },
+          "pub_date": "2025-03-15T09:00:00Z",
+          "web_url": "#",
+          "abstract": "A sailing club shortened its course to keep young crews within sight of the harbor entrance.",
+          "multimedia": []
+        },
+        {
+          "document_type": "article",
+          "_id": "demo:story:harbor-6",
+          "headline": {
+            "main": "The Breakwater’s Smallest Tenants"
+          },
+          "byline": {
+            "original": "By Demo Staff"
+          },
+          "pub_date": "2025-03-16T09:00:00Z",
+          "web_url": "#",
+          "abstract": "A field survey records which mussels and anemones appeared after new stones were set along the pier.",
+          "multimedia": []
+        },
+        {
+          "document_type": "article",
+          "_id": "demo:story:greenhouse-7",
+          "headline": {
+            "main": "A School Kitchen Tries a Different Lunch Calendar"
+          },
+          "byline": {
+            "original": "By Demo Staff"
+          },
+          "pub_date": "2025-03-17T09:00:00Z",
+          "web_url": "#",
+          "abstract": "The staff matched its menu to the harvest schedule and trialed two new lentil recipes with students.",
+          "multimedia": []
+        },
+        {
+          "document_type": "article",
+          "_id": "demo:story:arts",
+          "headline": {
+            "main": "A Mural That Follows the Tide"
+          },
+          "byline": {
+            "original": "By Demo Staff"
+          },
+          "pub_date": "2025-03-02T10:00:00Z",
+          "web_url": "#",
+          "abstract": "Painters used the harbor's old depth markers to map a mural on a flood wall.",
+          "multimedia": [
+            {
+              "url": "/projects/nytimesclone/demo-images/stage.svg",
+              "caption": "Two stools sit under a spotlight on the stage of a small theater.",
+              "copyright": "Demo illustration"
+            },
+            {
+              "url": "/projects/nytimesclone/demo-images/stage.svg",
+              "caption": "Two stools sit under a spotlight on the stage of a small theater.",
+              "copyright": "Demo illustration"
+            }
+          ]
+        },
+        {
+          "document_type": "article",
+          "_id": "demo:story:stage-4",
+          "headline": {
+            "main": "Two Stools and a Spotlight"
+          },
+          "byline": {
+            "original": "By Demo Staff"
+          },
+          "pub_date": "2025-03-14T09:00:00Z",
+          "web_url": "#",
+          "abstract": "A company pared down its set for a tour of libraries and community halls.",
+          "multimedia": []
+        },
+        {
+          "document_type": "article",
+          "_id": "demo:story:stage-5",
+          "headline": {
+            "main": "A Score Rehearsed With the Doors Open"
+          },
+          "byline": {
+            "original": "By Demo Staff"
+          },
+          "pub_date": "2025-03-15T09:00:00Z",
+          "web_url": "#",
+          "abstract": "Neighbors heard the first run-through as musicians adjusted to the echo of a former tram depot.",
+          "multimedia": []
+        },
+        {
+          "document_type": "article",
+          "_id": "demo:story:stage-6",
+          "headline": {
+            "main": "A Saturday Class in Stage Lighting"
+          },
+          "byline": {
+            "original": "By Demo Staff"
+          },
+          "pub_date": "2025-03-16T09:00:00Z",
+          "web_url": "#",
+          "abstract": "Students worked in pairs to light the same scene using one lamp and two borrowed reflectors.",
+          "multimedia": []
+        },
+        {
+          "document_type": "article",
+          "_id": "demo:story:workshop-1",
+          "headline": {
+            "main": "The Tool Shop Keeps Its Old Price Tags"
+          },
+          "byline": {
+            "original": "By Demo Staff"
+          },
+          "pub_date": "2025-03-11T09:00:00Z",
+          "web_url": "#",
+          "abstract": "An owner cataloged handwritten tags before taking down shelves built by the previous generation.",
+          "multimedia": [
+            {
+              "url": "/projects/nytimesclone/demo-images/workshop.svg",
+              "caption": "Hand tools hang above a timber bench in a shared workshop.",
+              "copyright": "Demo illustration"
+            },
+            {
+              "url": "/projects/nytimesclone/demo-images/workshop.svg",
+              "caption": "Hand tools hang above a timber bench in a shared workshop.",
+              "copyright": "Demo illustration"
+            }
+          ]
+        },
+        {
+          "document_type": "article",
+          "_id": "demo:story:workshop-6",
+          "headline": {
+            "main": "A Textile Class Starts With the Inside Seam"
+          },
+          "byline": {
+            "original": "By Demo Staff"
+          },
+          "pub_date": "2025-03-16T09:00:00Z",
+          "web_url": "#",
+          "abstract": "Students took apart worn garments to see how flat seams and linings were made.",
+          "multimedia": []
+        },
+        {
+          "document_type": "article",
+          "_id": "demo:story:workshop-7",
+          "headline": {
+            "main": "What a Shop Can Do With Its Offcuts"
+          },
+          "byline": {
+            "original": "By Demo Staff"
+          },
+          "pub_date": "2025-03-17T09:00:00Z",
+          "web_url": "#",
+          "abstract": "A carpenter offered labeled bins of wood scraps to craft clubs before sending the rest for recycling.",
+          "multimedia": []
+        },
+        {
+          "document_type": "article",
+          "_id": "demo:story:stage-7",
+          "headline": {
+            "main": "What Became of the Old Cinema Posters?"
+          },
+          "byline": {
+            "original": "By Demo Staff"
+          },
+          "pub_date": "2025-03-17T09:00:00Z",
+          "web_url": "#",
+          "abstract": "An archivist sorted screen-printed posters from a neighborhood cinema by the ink and paper used to make them.",
+          "multimedia": []
+        },
+        {
+          "document_type": "article",
+          "_id": "demo:story:automobiles",
+          "headline": {
+            "main": "A Repair Shop Gives Old Dashboards a Second Life"
+          },
+          "byline": {
+            "original": "By Demo Staff"
+          },
+          "pub_date": "2025-03-03T10:00:00Z",
+          "web_url": "#",
+          "abstract": "Apprentices restore broken instruments with salvaged dials and hand-cut lettering.",
+          "multimedia": [
+            {
+              "url": "/projects/nytimesclone/demo-images/workshop.svg",
+              "caption": "Hand tools hang above a timber bench in a shared workshop.",
+              "copyright": "Demo illustration"
+            },
+            {
+              "url": "/projects/nytimesclone/demo-images/workshop.svg",
+              "caption": "Hand tools hang above a timber bench in a shared workshop.",
+              "copyright": "Demo illustration"
+            }
+          ]
+        },
+        {
+          "document_type": "article",
+          "_id": "demo:story:workshop-5",
+          "headline": {
+            "main": "The Collectors Who Bring Their Own Screwdrivers"
+          },
+          "byline": {
+            "original": "By Demo Staff"
+          },
+          "pub_date": "2025-03-15T09:00:00Z",
+          "web_url": "#",
+          "abstract": "Restorers meet once a month to compare machines and trade hard-to-find screws and dials.",
+          "multimedia": []
+        },
+        {
+          "document_type": "article",
+          "_id": "demo:story:workshop-3",
+          "headline": {
+            "main": "One More Season for the Team’s Old Kit"
+          },
+          "byline": {
+            "original": "By Demo Staff"
+          },
+          "pub_date": "2025-03-13T09:00:00Z",
+          "web_url": "#",
+          "abstract": "Players brought their torn jackets and canvas bags to an evening of repairs before opening day.",
+          "multimedia": []
+        },
+        {
+          "document_type": "article",
+          "_id": "demo:story:main-street-2",
+          "headline": {
+            "main": "A Budget Hearing Moves onto the Bus Route"
+          },
+          "byline": {
+            "original": "By Demo Staff"
+          },
+          "pub_date": "2025-03-12T09:00:00Z",
+          "web_url": "#",
+          "abstract": "Officials booked a storefront near two stops for a session on sidewalk repairs.",
+          "multimedia": [
+            {
+              "url": "/projects/nytimesclone/demo-images/main-street.svg",
+              "caption": "A neighborhood bus stop stands outside a row of local shops.",
+              "copyright": "Demo illustration"
+            },
+            {
+              "url": "/projects/nytimesclone/demo-images/main-street.svg",
+              "caption": "A neighborhood bus stop stands outside a row of local shops.",
+              "copyright": "Demo illustration"
+            }
+          ]
+        },
+        {
+          "document_type": "article",
+          "_id": "demo:story:main-street-7",
+          "headline": {
+            "main": "The Clinic That Moved Two Doors Down"
+          },
+          "byline": {
+            "original": "By Demo Staff"
+          },
+          "pub_date": "2025-03-17T09:00:00Z",
+          "web_url": "#",
+          "abstract": "The new space puts the waiting room, consulting rooms and a sheltered entrance on the same level.",
+          "multimedia": []
+        },
+        {
+          "document_type": "article",
+          "_id": "demo:story:main-street-5",
+          "headline": {
+            "main": "Why the Longest Bus Ride Got Shorter"
+          },
+          "byline": {
+            "original": "By Demo Staff"
+          },
+          "pub_date": "2025-03-15T09:00:00Z",
+          "web_url": "#",
+          "abstract": "The operator timed every turn on the route before removing a loop through a delivery yard.",
+          "multimedia": []
+        },
+        {
+          "document_type": "article",
+          "_id": "demo:story:books",
+          "headline": {
+            "main": "The Return of the Traveling Book Cart"
+          },
+          "byline": {
+            "original": "By Demo Staff"
+          },
+          "pub_date": "2025-03-04T10:00:00Z",
+          "web_url": "#",
+          "abstract": "A librarian takes a cart of short novels to the last stops on an evening bus route.",
+          "multimedia": [
+            {
+              "url": "/projects/nytimesclone/demo-images/reading-room.svg",
+              "caption": "Afternoon light falls across a table and shelves in a public reading room.",
+              "copyright": "Demo illustration"
+            },
+            {
+              "url": "/projects/nytimesclone/demo-images/reading-room.svg",
+              "caption": "Afternoon light falls across a table and shelves in a public reading room.",
+              "copyright": "Demo illustration"
+            }
+          ]
+        },
+        {
+          "document_type": "article",
+          "_id": "demo:story:reading-room-3",
+          "headline": {
+            "main": "An Oral History Recorded at the Kitchen Table"
+          },
+          "byline": {
+            "original": "By Demo Staff"
+          },
+          "pub_date": "2025-03-13T09:00:00Z",
+          "web_url": "#",
+          "abstract": "Volunteers are interviewing former market workers and depositing edited transcripts in the town archive.",
+          "multimedia": []
+        },
+        {
+          "document_type": "article",
+          "_id": "demo:story:reading-room-4",
+          "headline": {
+            "main": "The Library Shelf Reserved for Unfinished Projects"
+          },
+          "byline": {
+            "original": "By Demo Staff"
+          },
+          "pub_date": "2025-03-14T09:00:00Z",
+          "web_url": "#",
+          "abstract": "Readers can exchange abandoned knitting patterns, half-filled sketchbooks and other work for someone else to finish.",
+          "multimedia": []
+        },
+        {
+          "document_type": "article",
+          "_id": "demo:story:reading-room-5",
+          "headline": {
+            "main": "Who Gets to Name a Public Room?"
+          },
+          "byline": {
+            "original": "By Demo Staff"
+          },
+          "pub_date": "2025-03-15T09:00:00Z",
+          "web_url": "#",
+          "abstract": "An advisory group wants library spaces to be named through a transparent nomination process.",
+          "multimedia": []
+        },
+        {
+          "document_type": "article",
+          "_id": "demo:story:stage-0",
+          "headline": {
+            "main": "The Small Theater That Kept Its Rehearsal Room"
+          },
+          "byline": {
+            "original": "By Demo Staff"
+          },
+          "pub_date": "2025-03-10T09:00:00Z",
+          "web_url": "#",
+          "abstract": "A group of performers renewed a lease that gives visiting companies two nights a week on the stage.",
+          "multimedia": [
+            {
+              "url": "/projects/nytimesclone/demo-images/stage.svg",
+              "caption": "Two stools sit under a spotlight on the stage of a small theater.",
+              "copyright": "Demo illustration"
+            },
+            {
+              "url": "/projects/nytimesclone/demo-images/stage.svg",
+              "caption": "Two stools sit under a spotlight on the stage of a small theater.",
+              "copyright": "Demo illustration"
+            }
+          ]
+        },
+        {
+          "document_type": "article",
+          "_id": "demo:story:reading-room-7",
+          "headline": {
+            "main": "A Weekend Course in Making a Book by Hand"
+          },
+          "byline": {
+            "original": "By Demo Staff"
+          },
+          "pub_date": "2025-03-17T09:00:00Z",
+          "web_url": "#",
+          "abstract": "Participants fold paper, sew a binding and leave with a notebook made to fit a coat pocket.",
+          "multimedia": []
+        },
+        {
+          "document_type": "article",
+          "_id": "demo:story:business",
+          "headline": {
+            "main": "A Bakery Tests the Four-Day Loaf"
+          },
+          "byline": {
+            "original": "By Demo Staff"
+          },
+          "pub_date": "2025-03-05T10:00:00Z",
+          "web_url": "#",
+          "abstract": "The owners of a neighborhood bakery shifted their baking schedule and shared the results at a town meeting.",
+          "multimedia": [
+            {
+              "url": "/projects/nytimesclone/demo-images/main-street.svg",
+              "caption": "A neighborhood bus stop stands outside a row of local shops.",
+              "copyright": "Demo illustration"
+            },
+            {
+              "url": "/projects/nytimesclone/demo-images/main-street.svg",
+              "caption": "A neighborhood bus stop stands outside a row of local shops.",
+              "copyright": "Demo illustration"
+            }
+          ]
+        },
+        {
+          "document_type": "article",
+          "_id": "demo:story:main-street-4",
+          "headline": {
+            "main": "The Small Apartments Above the Old Bakery"
+          },
+          "byline": {
+            "original": "By Demo Staff"
+          },
+          "pub_date": "2025-03-14T09:00:00Z",
+          "web_url": "#",
+          "abstract": "A conversion plan keeps room for a ground-floor business and opens the stairwell to daylight.",
+          "multimedia": []
+        },
+        {
+          "document_type": "article",
+          "_id": "demo:story:main-street-6",
+          "headline": {
+            "main": "A Street Team Draws Safer Routes to Practice"
+          },
+          "byline": {
+            "original": "By Demo Staff"
+          },
+          "pub_date": "2025-03-16T09:00:00Z",
+          "web_url": "#",
+          "abstract": "Parents and youth coaches marked the crossings they use on the way to the sports field.",
+          "multimedia": []
+        },
+        {
+          "document_type": "article",
+          "_id": "demo:story:fashion",
+          "headline": {
+            "main": "A Raincoat Designed Around Its Pockets"
+          },
+          "byline": {
+            "original": "By Demo Staff"
+          },
+          "pub_date": "2025-03-06T10:00:00Z",
+          "web_url": "#",
+          "abstract": "A costume maker asked bicycle couriers which tools they reach for in heavy rain.",
+          "multimedia": [
+            {
+              "url": "/projects/nytimesclone/demo-images/workshop.svg",
+              "caption": "Hand tools hang above a timber bench in a shared workshop.",
+              "copyright": "Demo illustration"
+            },
+            {
+              "url": "/projects/nytimesclone/demo-images/workshop.svg",
+              "caption": "Hand tools hang above a timber bench in a shared workshop.",
+              "copyright": "Demo illustration"
+            }
+          ]
+        },
+        {
+          "document_type": "article",
+          "_id": "demo:story:stage-2",
+          "headline": {
+            "main": "A Film Night for the People Who Work Late"
+          },
+          "byline": {
+            "original": "By Demo Staff"
+          },
+          "pub_date": "2025-03-12T09:00:00Z",
+          "web_url": "#",
+          "abstract": "A student group has added a second screening to its program of short comedies.",
+          "multimedia": [
+            {
+              "url": "/projects/nytimesclone/demo-images/stage.svg",
+              "caption": "Two stools sit under a spotlight on the stage of a small theater.",
+              "copyright": "Demo illustration"
+            },
+            {
+              "url": "/projects/nytimesclone/demo-images/stage.svg",
+              "caption": "Two stools sit under a spotlight on the stage of a small theater.",
+              "copyright": "Demo illustration"
+            }
+          ]
+        },
+        {
+          "document_type": "article",
+          "_id": "demo:story:food",
+          "headline": {
+            "main": "The Orchard That Trades Fruit for Recipes"
+          },
+          "byline": {
+            "original": "By Demo Staff"
+          },
+          "pub_date": "2025-03-07T10:00:00Z",
+          "web_url": "#",
+          "abstract": "Visitors bring handwritten recipes in exchange for small crates of late-season pears.",
+          "multimedia": [
+            {
+              "url": "/projects/nytimesclone/demo-images/greenhouse.svg",
+              "caption": "Rows of seedlings grow under the glass of a community greenhouse.",
+              "copyright": "Demo illustration"
+            },
+            {
+              "url": "/projects/nytimesclone/demo-images/greenhouse.svg",
+              "caption": "Rows of seedlings grow under the glass of a community greenhouse.",
+              "copyright": "Demo illustration"
+            }
+          ]
+        },
+        {
+          "document_type": "article",
+          "_id": "demo:story:main-street-0",
+          "headline": {
+            "main": "A Bus Stop Returns to the Shopping Street"
+          },
+          "byline": {
+            "original": "By Demo Staff"
+          },
+          "pub_date": "2025-03-10T09:00:00Z",
+          "web_url": "#",
+          "abstract": "The operator shifted the stop back one block after residents flagged a crossing with a short signal.",
+          "multimedia": [
+            {
+              "url": "/projects/nytimesclone/demo-images/main-street.svg",
+              "caption": "A neighborhood bus stop stands outside a row of local shops.",
+              "copyright": "Demo illustration"
+            },
+            {
+              "url": "/projects/nytimesclone/demo-images/main-street.svg",
+              "caption": "A neighborhood bus stop stands outside a row of local shops.",
+              "copyright": "Demo illustration"
+            }
+          ]
+        },
+        {
+          "document_type": "article",
+          "_id": "demo:story:health",
+          "headline": {
+            "main": "A Clinic Opens a Quiet Waiting Room"
+          },
+          "byline": {
+            "original": "By Demo Staff"
+          },
+          "pub_date": "2025-03-08T10:00:00Z",
+          "web_url": "#",
+          "abstract": "A community clinic offers a low-light room and lets patients check in on paper.",
+          "multimedia": [
+            {
+              "url": "/projects/nytimesclone/demo-images/main-street.svg",
+              "caption": "A neighborhood bus stop stands outside a row of local shops.",
+              "copyright": "Demo illustration"
+            },
+            {
+              "url": "/projects/nytimesclone/demo-images/main-street.svg",
+              "caption": "A neighborhood bus stop stands outside a row of local shops.",
+              "copyright": "Demo illustration"
+            }
+          ]
+        },
+        {
+          "document_type": "article",
+          "_id": "demo:story:greenhouse-1",
+          "headline": {
+            "main": "The Greenhouse Opens before the Street Market"
+          },
+          "byline": {
+            "original": "By Demo Staff"
+          },
+          "pub_date": "2025-03-11T09:00:00Z",
+          "web_url": "#",
+          "abstract": "Bakers and cooks can reserve herbs online, then collect them at the gate before setting up their stalls.",
+          "multimedia": [
+            {
+              "url": "/projects/nytimesclone/demo-images/greenhouse.svg",
+              "caption": "Rows of seedlings grow under the glass of a community greenhouse.",
+              "copyright": "Demo illustration"
+            },
+            {
+              "url": "/projects/nytimesclone/demo-images/greenhouse.svg",
+              "caption": "Rows of seedlings grow under the glass of a community greenhouse.",
+              "copyright": "Demo illustration"
+            }
+          ]
+        },
+        {
+          "document_type": "article",
+          "_id": "demo:story:greenhouse-6",
+          "headline": {
+            "main": "What the Bees Found on the Roof"
+          },
+          "byline": {
+            "original": "By Demo Staff"
+          },
+          "pub_date": "2025-03-16T09:00:00Z",
+          "web_url": "#",
+          "abstract": "A survey of a rooftop garden found that two small patches supplied most of its recorded insect visits.",
+          "multimedia": []
+        },
+        {
+          "document_type": "article",
+          "_id": "demo:story:insider",
+          "headline": {
+            "main": "How a Village Newsletter Checks Its Maps"
+          },
+          "byline": {
+            "original": "By Demo Staff"
+          },
+          "pub_date": "2025-03-09T10:00:00Z",
+          "web_url": "#",
+          "abstract": "Two volunteer editors walk disputed routes before printing directions for readers.",
+          "multimedia": [
+            {
+              "url": "/projects/nytimesclone/demo-images/reading-room.svg",
+              "caption": "Afternoon light falls across a table and shelves in a public reading room.",
+              "copyright": "Demo illustration"
+            },
+            {
+              "url": "/projects/nytimesclone/demo-images/reading-room.svg",
+              "caption": "Afternoon light falls across a table and shelves in a public reading room.",
+              "copyright": "Demo illustration"
+            }
+          ]
+        },
+        {
+          "document_type": "article",
+          "_id": "demo:story:reading-room-6",
+          "headline": {
+            "main": "The Essay Club Meets Without a Syllabus"
+          },
+          "byline": {
+            "original": "By Demo Staff"
+          },
+          "pub_date": "2025-03-16T09:00:00Z",
+          "web_url": "#",
+          "abstract": "Members spend each session reading a single piece aloud before they discuss what to bring next time.",
+          "multimedia": []
+        },
+        {
+          "document_type": "article",
+          "_id": "demo:story:magazine",
+          "headline": {
+            "main": "The People Who Wind the Town Clocks"
+          },
+          "byline": {
+            "original": "By Demo Staff"
+          },
+          "pub_date": "2025-03-10T10:00:00Z",
+          "web_url": "#",
+          "abstract": "A retired machinist keeps a notebook of spring lengths, missing keys and slow-running clocks.",
+          "multimedia": [
+            {
+              "url": "/projects/nytimesclone/demo-images/workshop.svg",
+              "caption": "Hand tools hang above a timber bench in a shared workshop.",
+              "copyright": "Demo illustration"
+            },
+            {
+              "url": "/projects/nytimesclone/demo-images/workshop.svg",
+              "caption": "Hand tools hang above a timber bench in a shared workshop.",
+              "copyright": "Demo illustration"
+            }
+          ]
+        },
+        {
+          "document_type": "article",
+          "_id": "demo:story:workshop-4",
+          "headline": {
+            "main": "A Shared Workshop Moves Into the Empty Storefront"
+          },
+          "byline": {
+            "original": "By Demo Staff"
+          },
+          "pub_date": "2025-03-14T09:00:00Z",
+          "web_url": "#",
+          "abstract": "The lease sets aside two afternoons for supervised classes and free tool loans.",
+          "multimedia": []
+        },
+        {
+          "document_type": "article",
+          "_id": "demo:story:reading-room-0",
+          "headline": {
+            "main": "The Reading Room Stays Open an Hour Longer"
+          },
+          "byline": {
+            "original": "By Demo Staff"
+          },
+          "pub_date": "2025-03-10T09:00:00Z",
+          "web_url": "#",
+          "abstract": "A pilot adds evening hours twice a week after a survey of commuters and students.",
+          "multimedia": [
+            {
+              "url": "/projects/nytimesclone/demo-images/reading-room.svg",
+              "caption": "Afternoon light falls across a table and shelves in a public reading room.",
+              "copyright": "Demo illustration"
+            },
+            {
+              "url": "/projects/nytimesclone/demo-images/reading-room.svg",
+              "caption": "Afternoon light falls across a table and shelves in a public reading room.",
+              "copyright": "Demo illustration"
+            }
+          ]
+        },
+        {
+          "document_type": "article",
+          "_id": "demo:story:movies",
+          "headline": {
+            "main": "A Silent Film Gets a New Score"
+          },
+          "byline": {
+            "original": "By Demo Staff"
+          },
+          "pub_date": "2025-03-11T10:00:00Z",
+          "web_url": "#",
+          "abstract": "Three music students used recorded tram bells to accompany a short film at an outdoor screening.",
+          "multimedia": [
+            {
+              "url": "/projects/nytimesclone/demo-images/stage.svg",
+              "caption": "Two stools sit under a spotlight on the stage of a small theater.",
+              "copyright": "Demo illustration"
+            },
+            {
+              "url": "/projects/nytimesclone/demo-images/stage.svg",
+              "caption": "Two stools sit under a spotlight on the stage of a small theater.",
+              "copyright": "Demo illustration"
+            }
+          ]
+        },
+        {
+          "document_type": "article",
+          "_id": "demo:story:reading-room-1",
+          "headline": {
+            "main": "A Map of the Town’s Lost Footpaths"
+          },
+          "byline": {
+            "original": "By Demo Staff"
+          },
+          "pub_date": "2025-03-11T09:00:00Z",
+          "web_url": "#",
+          "abstract": "A librarian traces vanished shortcuts through school essays, deeds and penciled notes on old maps.",
+          "multimedia": [
+            {
+              "url": "/projects/nytimesclone/demo-images/reading-room.svg",
+              "caption": "Afternoon light falls across a table and shelves in a public reading room.",
+              "copyright": "Demo illustration"
+            },
+            {
+              "url": "/projects/nytimesclone/demo-images/reading-room.svg",
+              "caption": "Afternoon light falls across a table and shelves in a public reading room.",
+              "copyright": "Demo illustration"
+            }
+          ]
+        },
+        {
+          "document_type": "article",
+          "_id": "demo:story:nyregion",
+          "headline": {
+            "main": "A Queens Block Builds a Tool Library"
+          },
+          "byline": {
+            "original": "By Demo Staff"
+          },
+          "pub_date": "2025-03-12T10:00:00Z",
+          "web_url": "#",
+          "abstract": "Neighbors filled a vacant storefront with ladders, folding tables and sewing machines available to borrow.",
+          "multimedia": [
+            {
+              "url": "/projects/nytimesclone/demo-images/main-street.svg",
+              "caption": "A neighborhood bus stop stands outside a row of local shops.",
+              "copyright": "Demo illustration"
+            },
+            {
+              "url": "/projects/nytimesclone/demo-images/main-street.svg",
+              "caption": "A neighborhood bus stop stands outside a row of local shops.",
+              "copyright": "Demo illustration"
+            }
+          ]
+        },
+        {
+          "document_type": "article",
+          "_id": "demo:story:main-street-3",
+          "headline": {
+            "main": "Counting Shoppers at Three Times of Day"
+          },
+          "byline": {
+            "original": "By Demo Staff"
+          },
+          "pub_date": "2025-03-13T09:00:00Z",
+          "web_url": "#",
+          "abstract": "Volunteers compared foot traffic on a market morning, a school afternoon and a rainy evening.",
+          "multimedia": []
+        },
+        {
+          "document_type": "article",
+          "_id": "demo:story:workshop-2",
+          "headline": {
+            "main": "An Apprentice Makes the Last Part by Hand"
+          },
+          "byline": {
+            "original": "By Demo Staff"
+          },
+          "pub_date": "2025-03-12T09:00:00Z",
+          "web_url": "#",
+          "abstract": "A trainee cut a replacement latch after the original turned out to be too small for a catalog part.",
+          "multimedia": [
+            {
+              "url": "/projects/nytimesclone/demo-images/workshop.svg",
+              "caption": "Hand tools hang above a timber bench in a shared workshop.",
+              "copyright": "Demo illustration"
+            },
+            {
+              "url": "/projects/nytimesclone/demo-images/workshop.svg",
+              "caption": "Hand tools hang above a timber bench in a shared workshop.",
+              "copyright": "Demo illustration"
+            }
+          ]
+        },
+        {
+          "document_type": "article",
+          "_id": "demo:story:obituaries",
+          "headline": {
+            "main": "Mara Flint, Keeper of the Hilltop Weather Logs, Dies at 88"
+          },
+          "byline": {
+            "original": "By Demo Staff"
+          },
+          "pub_date": "2025-03-13T10:00:00Z",
+          "web_url": "#",
+          "abstract": "For four decades, Flint recorded rainfall in blue notebooks that now belong to the village library.",
+          "multimedia": [
+            {
+              "url": "/projects/nytimesclone/demo-images/reading-room.svg",
+              "caption": "Afternoon light falls across a table and shelves in a public reading room.",
+              "copyright": "Demo illustration"
+            },
+            {
+              "url": "/projects/nytimesclone/demo-images/reading-room.svg",
+              "caption": "Afternoon light falls across a table and shelves in a public reading room.",
+              "copyright": "Demo illustration"
+            }
+          ]
+        },
+        {
+          "document_type": "article",
+          "_id": "demo:story:greenhouse-0",
+          "headline": {
+            "main": "An Empty Lot Becomes a Seedling Nursery"
+          },
+          "byline": {
+            "original": "By Demo Staff"
+          },
+          "pub_date": "2025-03-10T09:00:00Z",
+          "web_url": "#",
+          "abstract": "Garden volunteers built a low-cost greenhouse where schools can pick up plants for spring beds.",
+          "multimedia": [
+            {
+              "url": "/projects/nytimesclone/demo-images/greenhouse.svg",
+              "caption": "Rows of seedlings grow under the glass of a community greenhouse.",
+              "copyright": "Demo illustration"
+            },
+            {
+              "url": "/projects/nytimesclone/demo-images/greenhouse.svg",
+              "caption": "Rows of seedlings grow under the glass of a community greenhouse.",
+              "copyright": "Demo illustration"
+            }
+          ]
+        },
+        {
+          "document_type": "article",
+          "_id": "demo:story:opinion",
+          "headline": {
+            "main": "Give the Public Bench a Better View"
+          },
+          "byline": {
+            "original": "By Demo Staff"
+          },
+          "pub_date": "2025-03-14T10:00:00Z",
+          "web_url": "#",
+          "abstract": "A landscape designer makes the case for visiting a proposed bench site at different hours of the day.",
+          "multimedia": [
+            {
+              "url": "/projects/nytimesclone/demo-images/main-street.svg",
+              "caption": "A neighborhood bus stop stands outside a row of local shops.",
+              "copyright": "Demo illustration"
+            },
+            {
+              "url": "/projects/nytimesclone/demo-images/main-street.svg",
+              "caption": "A neighborhood bus stop stands outside a row of local shops.",
+              "copyright": "Demo illustration"
+            }
+          ]
+        },
+        {
+          "document_type": "article",
+          "_id": "demo:story:politics",
+          "headline": {
+            "main": "Mock Council Sessions Move Into the Library"
+          },
+          "byline": {
+            "original": "By Demo Staff"
+          },
+          "pub_date": "2025-03-15T10:00:00Z",
+          "web_url": "#",
+          "abstract": "Students learn to read a municipal budget by debating a fictional bridge repair.",
+          "multimedia": [
+            {
+              "url": "/projects/nytimesclone/demo-images/main-street.svg",
+              "caption": "A neighborhood bus stop stands outside a row of local shops.",
+              "copyright": "Demo illustration"
+            },
+            {
+              "url": "/projects/nytimesclone/demo-images/main-street.svg",
+              "caption": "A neighborhood bus stop stands outside a row of local shops.",
+              "copyright": "Demo illustration"
+            }
+          ]
+        },
+        {
+          "document_type": "article",
+          "_id": "demo:story:reading-room-2",
+          "headline": {
+            "main": "The Small Press That Prints in Batches of Fifty"
+          },
+          "byline": {
+            "original": "By Demo Staff"
+          },
+          "pub_date": "2025-03-12T09:00:00Z",
+          "web_url": "#",
+          "abstract": "A publisher is testing shorter runs to keep more local writers in print.",
+          "multimedia": [
+            {
+              "url": "/projects/nytimesclone/demo-images/reading-room.svg",
+              "caption": "Afternoon light falls across a table and shelves in a public reading room.",
+              "copyright": "Demo illustration"
+            },
+            {
+              "url": "/projects/nytimesclone/demo-images/reading-room.svg",
+              "caption": "Afternoon light falls across a table and shelves in a public reading room.",
+              "copyright": "Demo illustration"
+            }
+          ]
+        },
+        {
+          "document_type": "article",
+          "_id": "demo:story:realestate",
+          "headline": {
+            "main": "A Former Post Office Gets Six Small Apartments"
+          },
+          "byline": {
+            "original": "By Demo Staff"
+          },
+          "pub_date": "2025-03-16T10:00:00Z",
+          "web_url": "#",
+          "abstract": "The building's wide sorting room becomes a shared workshop for residents.",
+          "multimedia": [
+            {
+              "url": "/projects/nytimesclone/demo-images/main-street.svg",
+              "caption": "A neighborhood bus stop stands outside a row of local shops.",
+              "copyright": "Demo illustration"
+            },
+            {
+              "url": "/projects/nytimesclone/demo-images/main-street.svg",
+              "caption": "A neighborhood bus stop stands outside a row of local shops.",
+              "copyright": "Demo illustration"
+            }
+          ]
+        },
+        {
+          "document_type": "article",
+          "_id": "demo:story:workshop-0",
+          "headline": {
+            "main": "The Repair Bench at the End of the Hall"
+          },
+          "byline": {
+            "original": "By Demo Staff"
+          },
+          "pub_date": "2025-03-10T09:00:00Z",
+          "web_url": "#",
+          "abstract": "A volunteer fixes small appliances at an open workshop and shows their owners how to diagnose the fault.",
+          "multimedia": [
+            {
+              "url": "/projects/nytimesclone/demo-images/workshop.svg",
+              "caption": "Hand tools hang above a timber bench in a shared workshop.",
+              "copyright": "Demo illustration"
+            },
+            {
+              "url": "/projects/nytimesclone/demo-images/workshop.svg",
+              "caption": "Hand tools hang above a timber bench in a shared workshop.",
+              "copyright": "Demo illustration"
+            }
+          ]
+        },
+        {
+          "document_type": "article",
+          "_id": "demo:story:science",
+          "headline": {
+            "main": "The Seed Trial That Began With a Broken Greenhouse"
+          },
+          "byline": {
+            "original": "By Demo Staff"
+          },
+          "pub_date": "2025-03-17T10:00:00Z",
+          "web_url": "#",
+          "abstract": "Gardeners compare which plants germinate after uneven frost across six neighborhood plots.",
+          "multimedia": [
+            {
+              "url": "/projects/nytimesclone/demo-images/greenhouse.svg",
+              "caption": "Rows of seedlings grow under the glass of a community greenhouse.",
+              "copyright": "Demo illustration"
+            },
+            {
+              "url": "/projects/nytimesclone/demo-images/greenhouse.svg",
+              "caption": "Rows of seedlings grow under the glass of a community greenhouse.",
+              "copyright": "Demo illustration"
+            }
+          ]
+        },
+        {
+          "document_type": "article",
+          "_id": "demo:story:harbor-1",
+          "headline": {
+            "main": "The Quarter-Hour Walk Around the New Pier"
+          },
+          "byline": {
+            "original": "By Demo Staff"
+          },
+          "pub_date": "2025-03-11T09:00:00Z",
+          "web_url": "#",
+          "abstract": "A short waterfront loop now reaches a public lookout without crossing the freight yard.",
+          "multimedia": [
+            {
+              "url": "/projects/nytimesclone/demo-images/harbor.svg",
+              "caption": "A ferry crosses a sheltered bay in the late afternoon.",
+              "copyright": "Demo illustration"
+            },
+            {
+              "url": "/projects/nytimesclone/demo-images/harbor.svg",
+              "caption": "A ferry crosses a sheltered bay in the late afternoon.",
+              "copyright": "Demo illustration"
+            }
+          ]
+        },
+        {
+          "document_type": "article",
+          "_id": "demo:story:harbor-7",
+          "headline": {
+            "main": "What the Last Ferry Carries"
+          },
+          "byline": {
+            "original": "By Demo Staff"
+          },
+          "pub_date": "2025-03-17T09:00:00Z",
+          "web_url": "#",
+          "abstract": "Night crews bring empty crates, library returns and a handful of passengers across the bay.",
+          "multimedia": []
+        },
+        {
+          "document_type": "article",
+          "_id": "demo:story:sports",
+          "headline": {
+            "main": "A Relay Race Finds Room for Late Starters"
+          },
+          "byline": {
+            "original": "By Demo Staff"
+          },
+          "pub_date": "2025-03-18T10:00:00Z",
+          "web_url": "#",
+          "abstract": "A local club stages races at dusk so people who work weekends can take part.",
+          "multimedia": [
+            {
+              "url": "/projects/nytimesclone/demo-images/main-street.svg",
+              "caption": "A neighborhood bus stop stands outside a row of local shops.",
+              "copyright": "Demo illustration"
+            },
+            {
+              "url": "/projects/nytimesclone/demo-images/main-street.svg",
+              "caption": "A neighborhood bus stop stands outside a row of local shops.",
+              "copyright": "Demo illustration"
+            }
+          ]
+        },
+        {
+          "document_type": "article",
+          "_id": "demo:story:harbor-2",
+          "headline": {
+            "main": "How a Boat Crew Counts the Fog"
+          },
+          "byline": {
+            "original": "By Demo Staff"
+          },
+          "pub_date": "2025-03-12T09:00:00Z",
+          "web_url": "#",
+          "abstract": "Harbor workers compare handwritten visibility logs with readings from a sensor on the breakwater.",
+          "multimedia": [
+            {
+              "url": "/projects/nytimesclone/demo-images/harbor.svg",
+              "caption": "A ferry crosses a sheltered bay in the late afternoon.",
+              "copyright": "Demo illustration"
+            },
+            {
+              "url": "/projects/nytimesclone/demo-images/harbor.svg",
+              "caption": "A ferry crosses a sheltered bay in the late afternoon.",
+              "copyright": "Demo illustration"
+            }
+          ]
+        },
+        {
+          "document_type": "article",
+          "_id": "demo:story:style",
+          "headline": {
+            "main": "When the Mending Circle Meets at Lunch"
+          },
+          "byline": {
+            "original": "By Demo Staff"
+          },
+          "pub_date": "2025-03-19T10:00:00Z",
+          "web_url": "#",
+          "abstract": "Office workers spend their breaks practicing visible repairs on worn cuffs and elbows.",
+          "multimedia": [
+            {
+              "url": "/projects/nytimesclone/demo-images/workshop.svg",
+              "caption": "Hand tools hang above a timber bench in a shared workshop.",
+              "copyright": "Demo illustration"
+            },
+            {
+              "url": "/projects/nytimesclone/demo-images/workshop.svg",
+              "caption": "Hand tools hang above a timber bench in a shared workshop.",
+              "copyright": "Demo illustration"
+            }
+          ]
+        },
+        {
+          "document_type": "article",
+          "_id": "demo:story:sundayreview",
+          "headline": {
+            "main": "What We Leave on the Windowsill"
+          },
+          "byline": {
+            "original": "By Demo Staff"
+          },
+          "pub_date": "2025-03-20T10:00:00Z",
+          "web_url": "#",
+          "abstract": "An essay follows the small objects families carry from one rented home to another.",
+          "multimedia": [
+            {
+              "url": "/projects/nytimesclone/demo-images/reading-room.svg",
+              "caption": "Afternoon light falls across a table and shelves in a public reading room.",
+              "copyright": "Demo illustration"
+            },
+            {
+              "url": "/projects/nytimesclone/demo-images/reading-room.svg",
+              "caption": "Afternoon light falls across a table and shelves in a public reading room.",
+              "copyright": "Demo illustration"
+            }
+          ]
+        },
+        {
+          "document_type": "article",
+          "_id": "demo:story:main-street-1",
+          "headline": {
+            "main": "A Corner Shop Opens Its Side Door to Neighbors"
+          },
+          "byline": {
+            "original": "By Demo Staff"
+          },
+          "pub_date": "2025-03-11T09:00:00Z",
+          "web_url": "#",
+          "abstract": "The owner cleared a small room for after-school clubs and a weekly paperwork clinic.",
+          "multimedia": [
+            {
+              "url": "/projects/nytimesclone/demo-images/main-street.svg",
+              "caption": "A neighborhood bus stop stands outside a row of local shops.",
+              "copyright": "Demo illustration"
+            },
+            {
+              "url": "/projects/nytimesclone/demo-images/main-street.svg",
+              "caption": "A neighborhood bus stop stands outside a row of local shops.",
+              "copyright": "Demo illustration"
+            }
+          ]
+        },
+        {
+          "document_type": "article",
+          "_id": "demo:story:t-magazine",
+          "headline": {
+            "main": "A Studio Built Around the Afternoon Shadow"
+          },
+          "byline": {
+            "original": "By Demo Staff"
+          },
+          "pub_date": "2025-03-21T10:00:00Z",
+          "web_url": "#",
+          "abstract": "A ceramicist arranges shelves by the bands of shade that cross her workshop.",
+          "multimedia": [
+            {
+              "url": "/projects/nytimesclone/demo-images/workshop.svg",
+              "caption": "Hand tools hang above a timber bench in a shared workshop.",
+              "copyright": "Demo illustration"
+            },
+            {
+              "url": "/projects/nytimesclone/demo-images/workshop.svg",
+              "caption": "Hand tools hang above a timber bench in a shared workshop.",
+              "copyright": "Demo illustration"
+            }
+          ]
+        },
+        {
+          "document_type": "article",
+          "_id": "demo:story:technology",
+          "headline": {
+            "main": "A Park Map That Works After the Signal Drops"
+          },
+          "byline": {
+            "original": "By Demo Staff"
+          },
+          "pub_date": "2025-03-22T10:00:00Z",
+          "web_url": "#",
+          "abstract": "A volunteer team makes trail directions available on phones even beyond cell coverage.",
+          "multimedia": [
+            {
+              "url": "/projects/nytimesclone/demo-images/workshop.svg",
+              "caption": "Hand tools hang above a timber bench in a shared workshop.",
+              "copyright": "Demo illustration"
+            },
+            {
+              "url": "/projects/nytimesclone/demo-images/workshop.svg",
+              "caption": "Hand tools hang above a timber bench in a shared workshop.",
+              "copyright": "Demo illustration"
+            }
+          ]
+        },
+        {
+          "document_type": "article",
+          "_id": "demo:story:theater",
+          "headline": {
+            "main": "A Play Written for a Very Narrow Stage"
+          },
+          "byline": {
+            "original": "By Demo Staff"
+          },
+          "pub_date": "2025-03-23T10:00:00Z",
+          "web_url": "#",
+          "abstract": "A small troupe replaces painted scenery with folding stools and cues from the wings.",
+          "multimedia": [
+            {
+              "url": "/projects/nytimesclone/demo-images/stage.svg",
+              "caption": "Two stools sit under a spotlight on the stage of a small theater.",
+              "copyright": "Demo illustration"
+            },
+            {
+              "url": "/projects/nytimesclone/demo-images/stage.svg",
+              "caption": "Two stools sit under a spotlight on the stage of a small theater.",
+              "copyright": "Demo illustration"
+            }
+          ]
+        },
+        {
+          "document_type": "article",
+          "_id": "demo:story:travel",
+          "headline": {
+            "main": "A Weekend on the Slow River Route"
+          },
+          "byline": {
+            "original": "By Demo Staff"
+          },
+          "pub_date": "2025-03-24T10:00:00Z",
+          "web_url": "#",
+          "abstract": "Three ferry stops connect a timber museum, a riverside hostel and a weekly market.",
+          "multimedia": [
+            {
+              "url": "/projects/nytimesclone/demo-images/harbor.svg",
+              "caption": "A ferry crosses a sheltered bay in the late afternoon.",
+              "copyright": "Demo illustration"
+            },
+            {
+              "url": "/projects/nytimesclone/demo-images/harbor.svg",
+              "caption": "A ferry crosses a sheltered bay in the late afternoon.",
+              "copyright": "Demo illustration"
+            }
+          ]
+        },
+        {
+          "document_type": "article",
+          "_id": "demo:story:harbor-3",
+          "headline": {
+            "main": "The Floating Repair Shed Comes Ashore"
+          },
+          "byline": {
+            "original": "By Demo Staff"
+          },
+          "pub_date": "2025-03-13T09:00:00Z",
+          "web_url": "#",
+          "abstract": "An old work barge will serve as a place for students to learn how to patch wooden hulls.",
+          "multimedia": []
+        },
+        {
+          "document_type": "article",
+          "_id": "demo:story:upshot",
+          "headline": {
+            "main": "What a Month of Bus Counts Can Tell Us"
+          },
+          "byline": {
+            "original": "By Demo Staff"
+          },
+          "pub_date": "2025-03-25T10:00:00Z",
+          "web_url": "#",
+          "abstract": "A club's tally shows how ridership changed on market days and during road repairs.",
+          "multimedia": [
+            {
+              "url": "/projects/nytimesclone/demo-images/main-street.svg",
+              "caption": "A neighborhood bus stop stands outside a row of local shops.",
+              "copyright": "Demo illustration"
+            },
+            {
+              "url": "/projects/nytimesclone/demo-images/main-street.svg",
+              "caption": "A neighborhood bus stop stands outside a row of local shops.",
+              "copyright": "Demo illustration"
+            }
+          ]
+        },
+        {
+          "document_type": "article",
+          "_id": "demo:story:us",
+          "headline": {
+            "main": "A Mountain Town Turns an Empty School Into a Workshop"
+          },
+          "byline": {
+            "original": "By Demo Staff"
+          },
+          "pub_date": "2025-03-26T10:00:00Z",
+          "web_url": "#",
+          "abstract": "Residents voted to reopen the building for classes in carpentry, bookbinding and ceramics.",
+          "multimedia": [
+            {
+              "url": "/projects/nytimesclone/demo-images/main-street.svg",
+              "caption": "A neighborhood bus stop stands outside a row of local shops.",
+              "copyright": "Demo illustration"
+            },
+            {
+              "url": "/projects/nytimesclone/demo-images/main-street.svg",
+              "caption": "A neighborhood bus stop stands outside a row of local shops.",
+              "copyright": "Demo illustration"
+            }
+          ]
+        },
+        {
+          "document_type": "article",
+          "_id": "demo:story:world",
+          "headline": {
+            "main": "Island Libraries Share a Floating Collection"
+          },
+          "byline": {
+            "original": "By Demo Staff"
+          },
+          "pub_date": "2025-03-27T10:00:00Z",
+          "web_url": "#",
+          "abstract": "A weekly ferry carries book crates between three villages around a sheltered bay.",
+          "multimedia": [
+            {
+              "url": "/projects/nytimesclone/demo-images/harbor.svg",
+              "caption": "A ferry crosses a sheltered bay in the late afternoon.",
+              "copyright": "Demo illustration"
+            },
+            {
+              "url": "/projects/nytimesclone/demo-images/harbor.svg",
+              "caption": "A ferry crosses a sheltered bay in the late afternoon.",
+              "copyright": "Demo illustration"
+            }
+          ]
+        },
+        {
+          "document_type": "article",
+          "_id": "demo:story:night-bus",
+          "headline": {
+            "main": "The Night Bus Gets a Harbor Stop"
+          },
+          "byline": {
+            "original": "By Demo Staff"
+          },
+          "pub_date": "2025-03-28T08:30:00Z",
+          "web_url": "#",
+          "abstract": "The pilot route gives early-shift ferry crews a ride to the docks.",
+          "multimedia": [
+            {
+              "url": "/projects/nytimesclone/demo-images/main-street.svg",
+              "caption": "A neighborhood bus stop stands outside a row of local shops.",
+              "copyright": "Demo illustration"
+            },
+            {
+              "url": "/projects/nytimesclone/demo-images/main-street.svg",
+              "caption": "A neighborhood bus stop stands outside a row of local shops.",
+              "copyright": "Demo illustration"
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "today": {
+    "response": {
+      "docs": [
+        {
+          "document_type": "article",
+          "_id": "demo:story:night-bus",
+          "headline": {
+            "main": "The Night Bus Gets a Harbor Stop"
+          },
+          "byline": {
+            "original": "By Demo Staff"
+          },
+          "pub_date": "2025-03-28T08:30:00Z",
+          "web_url": "#",
+          "abstract": "The pilot route gives early-shift ferry crews a ride to the docks.",
+          "multimedia": [
+            {
+              "url": "/projects/nytimesclone/demo-images/main-street.svg",
+              "caption": "A neighborhood bus stop stands outside a row of local shops.",
+              "copyright": "Demo illustration"
+            },
+            {
+              "url": "/projects/nytimesclone/demo-images/main-street.svg",
+              "caption": "A neighborhood bus stop stands outside a row of local shops.",
+              "copyright": "Demo illustration"
+            }
+          ]
+        },
+        {
+          "document_type": "article",
+          "_id": "demo:story:main-street-3",
+          "headline": {
+            "main": "Counting Shoppers at Three Times of Day"
+          },
+          "byline": {
+            "original": "By Demo Staff"
+          },
+          "pub_date": "2025-03-13T09:00:00Z",
+          "web_url": "#",
+          "abstract": "Volunteers compared foot traffic on a market morning, a school afternoon and a rainy evening.",
+          "multimedia": []
+        },
+        {
+          "document_type": "article",
+          "_id": "demo:story:main-street-4",
+          "headline": {
+            "main": "The Small Apartments Above the Old Bakery"
+          },
+          "byline": {
+            "original": "By Demo Staff"
+          },
+          "pub_date": "2025-03-14T09:00:00Z",
+          "web_url": "#",
+          "abstract": "A conversion plan keeps room for a ground-floor business and opens the stairwell to daylight.",
+          "multimedia": []
+        },
+        {
+          "document_type": "article",
+          "_id": "demo:story:main-street-5",
+          "headline": {
+            "main": "Why the Longest Bus Ride Got Shorter"
+          },
+          "byline": {
+            "original": "By Demo Staff"
+          },
+          "pub_date": "2025-03-15T09:00:00Z",
+          "web_url": "#",
+          "abstract": "The operator timed every turn on the route before removing a loop through a delivery yard.",
+          "multimedia": []
+        },
+        {
+          "document_type": "article",
+          "_id": "demo:story:stage-0",
+          "headline": {
+            "main": "The Small Theater That Kept Its Rehearsal Room"
+          },
+          "byline": {
+            "original": "By Demo Staff"
+          },
+          "pub_date": "2025-03-10T09:00:00Z",
+          "web_url": "#",
+          "abstract": "A group of performers renewed a lease that gives visiting companies two nights a week on the stage.",
+          "multimedia": [
+            {
+              "url": "/projects/nytimesclone/demo-images/stage.svg",
+              "caption": "Two stools sit under a spotlight on the stage of a small theater.",
+              "copyright": "Demo illustration"
+            },
+            {
+              "url": "/projects/nytimesclone/demo-images/stage.svg",
+              "caption": "Two stools sit under a spotlight on the stage of a small theater.",
+              "copyright": "Demo illustration"
+            }
+          ]
+        },
+        {
+          "document_type": "article",
+          "_id": "demo:story:stage-5",
+          "headline": {
+            "main": "A Score Rehearsed With the Doors Open"
+          },
+          "byline": {
+            "original": "By Demo Staff"
+          },
+          "pub_date": "2025-03-15T09:00:00Z",
+          "web_url": "#",
+          "abstract": "Neighbors heard the first run-through as musicians adjusted to the echo of a former tram depot.",
+          "multimedia": []
+        },
+        {
+          "document_type": "article",
+          "_id": "demo:story:stage-6",
+          "headline": {
+            "main": "A Saturday Class in Stage Lighting"
+          },
+          "byline": {
+            "original": "By Demo Staff"
+          },
+          "pub_date": "2025-03-16T09:00:00Z",
+          "web_url": "#",
+          "abstract": "Students worked in pairs to light the same scene using one lamp and two borrowed reflectors.",
+          "multimedia": []
+        },
+        {
+          "document_type": "article",
+          "_id": "demo:story:main-street-7",
+          "headline": {
+            "main": "The Clinic That Moved Two Doors Down"
+          },
+          "byline": {
+            "original": "By Demo Staff"
+          },
+          "pub_date": "2025-03-17T09:00:00Z",
+          "web_url": "#",
+          "abstract": "The new space puts the waiting room, consulting rooms and a sheltered entrance on the same level.",
+          "multimedia": []
+        }
+      ]
+    }
+  }
+}

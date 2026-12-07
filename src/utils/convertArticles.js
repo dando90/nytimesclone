@@ -30,10 +30,12 @@ export const convertSearchArticle = (article, index) => {
     abstract: abstract || "Article description not available",
     image: {
       url: multimedia?.[1]?.url
-        ? `https://www.nytimes.com/${multimedia[1].url}`
+        ? multimedia[1].url.startsWith(`${process.env.PUBLIC_URL}/demo-images/`)
+          ? multimedia[1].url
+          : `https://www.nytimes.com/${multimedia[1].url}`
         : null,
-      caption: multimedia?.caption,
-      copyright: "Copyright info not available",
+      caption: multimedia?.[1]?.caption ?? multimedia?.caption,
+      copyright: multimedia?.[1]?.copyright || "Copyright info not available",
       show: index % 4 === 0 ? true : false,
     },
   };

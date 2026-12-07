@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 600">
+  <title>Storefronts and a bus stop on a neighborhood street</title>
+  <rect width="960" height="600" fill="#dcd8c2"/>
+  <path d="M0 440h960v160H0z" fill="#716f66"/>
+  <path d="M0 439h960v34H0z" fill="#a69e87"/>
+  <path d="M44 210h253v229H44z" fill="#a35f48"/>
+  <path d="M303 164h331v275H303z" fill="#c5a475"/>
+  <path d="M640 231h269v208H640z" fill="#6d847d"/>
+  <path d="M32 208h277v23H32zm258-46h359v23H290zm339 66h292v19H629z" fill="#514d43"/>
+  <path d="M79 264h52v53H79zm119 0h56v53h-56zm145-55h63v69h-63zm96 0h63v69h-63zm96 0h63v69h-63zm151 58h61v56h-61zm112 0h64v56h-64z" fill="#e5d6b1"/>
+  <path d="M73 363h190v76H73zm267-31h257v107H340zm328 38h210v69H668z" fill="#435a59"/>
+  <path d="m58 361 25-35h173l19 35zm264-31 27-29h235l31 29zm335 39 24-31h187l22 31z" fill="#ded1ae"/>
+  <path d="M754 441v-70" stroke="#353d3c" stroke-width="7"/>
+  <rect x="735" y="350" width="38" height="29" rx="3" fill="#ce945d"/>
+  <path d="M27 545h175m103 0h175m103 0h175m103 0h99" stroke="#e2c48e" stroke-width="6"/>
+</svg>

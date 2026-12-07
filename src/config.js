@@ -1,12 +1,10 @@
 const apiURIs = {
-  allSections: () =>
-    `https://api.nytimes.com/svc/news/v3/content/section-list.json?api-key=${process.env.REACT_APP_NYTIMES_API_KEY}`,
   sectionArticles: (section) =>
-    `https://api.nytimes.com/svc/topstories/v2/${section}.json?api-key=${process.env.REACT_APP_NYTIMES_API_KEY}`,
+    `section=${encodeURIComponent(section)}`,
   searchArticles: (query) =>
-    `https://api.nytimes.com/svc/search/v2/articlesearch.json?q=${query}&api-key=${process.env.REACT_APP_NYTIMES_API_KEY}`,
+    `q=${encodeURIComponent(query ?? "")}`,
   dayArticles: (data) =>
-    `https://api.nytimes.com/svc/search/v2/articlesearch.json?fq=pub_date:("${data}")&api-key=${process.env.REACT_APP_NYTIMES_API_KEY}`,
+    `day=${data}`,
 };
 
 //impostare tutte le funzioni con useCallBack(fn,[])

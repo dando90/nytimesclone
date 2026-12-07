@@ -1,5 +1,5 @@
 import { useEffect, useState } from "react";
-import axios from "axios";
+import demoArticles from "./demoArticles.json";
 
 const useAxios = (url) => {
   const [isLoading, setIsLoading] = useState(true);
@@ -7,13 +7,26 @@ const useAxios = (url) => {
   const [data, setData] = useState(null);
 
   useEffect(() => {
-    const fetchData = async () => {
+    const fetchData = () => {
       setIsLoading(true);
       setError("");
       setData(null);
       try {
-        const response = await axios.get(url);
-        setData(response.data);
+        const request = new URLSearchParams(url);
+        const section = request.get("section");
+        if (section !== null) {
+          setData({ results: demoArticles.sections[section]?.results ?? [] });
+        } else if (request.has("day")) {
+          setData({ response: { docs: demoArticles.today.response.docs } });
+        } else {
+          const query = (request.get("q") ?? "").trim().toLowerCase();
+          const docs = demoArticles.search.response.docs.filter((article) =>
+            `${article.headline.main} ${article.abstract}`
+              .toLowerCase()
+              .includes(query)
+          );
+          setData({ response: { docs } });
+        }
       } catch (error) {
         setError(error);
       } finally {
